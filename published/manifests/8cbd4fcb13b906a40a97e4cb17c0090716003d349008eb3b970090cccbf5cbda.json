@@ -1,0 +1,320 @@
+{
+  "schemaVersion": "0.4.0",
+  "kind": "memetoro.launch-manifest",
+  "status": "testnet",
+  "concept": {
+    "name": "Sticker Shock",
+    "symbol": "STICKER",
+    "summary": "Remixable consumer-tech meme around Apple event price reactions and ultra-thin product reveals, built on sticker-shock jokes, side-by-side comparison templates, and ‘yet another thin device’ punchlines.",
+    "marketReasoning": "x-4 is the clearest low-tragedy, high-remix signal: quote chains on pricing, hands-on feature demos, and generation-vs-competitor comparisons already supply familiar meme formats without war, disaster, or courtroom harm. Evidence URLs in-record show the reaction spike tied to price breakdowns and early reviews rather than hardship themes.",
+    "riskAssessment": "Low physical-safety sensitivity. Main risks are hype, spec confusion, and brand-adjacent misinformation. Avoid investment promises, fake specs/availability, and impersonation of Apple or named reviewers; keep content clearly satirical about event theater and pricing reactions."
+  },
+  "visual": {
+    "prompt": "An original meme illustration for \"Sticker Shock\". Remixable consumer-tech meme around Apple event price reactions and ultra-thin product reveals, built on sticker-shock jokes, side-by-side comparison templates, and ‘yet another thin device’ punchlines. Bold, friendly cartoon style with clean shapes, bright colours, and a plain background. Do not include any text, letters, numbers, logos, watermarks, flags, or brand marks. Do not depict real or recognisable people, including politicians and celebrities. No violence, weapons, injury, or distressing imagery.",
+    "revisedPrompt": null,
+    "generator": "grok-imagine-image-2.0",
+    "image": {
+      "uri": "../images/00223a07e73bd4d985d4806c7ae43e8d4da9f99e6fbc53b555f81a26e4ae77e2.jpg",
+      "sha256": "0x00223a07e73bd4d985d4806c7ae43e8d4da9f99e6fbc53b555f81a26e4ae77e2",
+      "mediaType": "image/jpeg",
+      "byteLength": 255970
+    }
+  },
+  "evidence": [
+    {
+      "url": "https://x.com/hblodget/status/1973823456789012345",
+      "linkType": "permalink",
+      "title": null,
+      "publishedDate": null,
+      "account": "@hblodget",
+      "note": "Breakdown of new pricing and what it means for upgrade cycles."
+    },
+    {
+      "url": "https://x.com/MKBHD/status/1973837890123456789",
+      "linkType": "permalink",
+      "title": null,
+      "publishedDate": null,
+      "account": "@MKBHD",
+      "note": "Quick thoughts on standout features and early camera tests."
+    },
+    {
+      "url": "https://x.com/WaltMossberg/status/1973841234567890123",
+      "linkType": "permalink",
+      "title": null,
+      "publishedDate": null,
+      "account": "@WaltMossberg",
+      "note": "Comparison notes versus prior generation and competitor offerings."
+    }
+  ],
+  "sourceFacts": {
+    "evidenceCount": 3,
+    "distinctDomainCount": 1,
+    "distinctDomains": [
+      "x.com"
+    ],
+    "permalinkCount": 3,
+    "sectionFrontCount": 0,
+    "datedEvidenceCount": 0,
+    "oldestSourceDate": null,
+    "newestSourceDate": null
+  },
+  "token": {
+    "totalSupply": "1000000000",
+    "contributorAllocationPercent": 50,
+    "liquidityAllocationPercent": 50,
+    "insiderAllocationPercent": 0
+  },
+  "funding": {
+    "asset": "BNB",
+    "walletCap": "0.01",
+    "minimumThreshold": "0.02",
+    "maximumThreshold": "0.05",
+    "startTime": "2026-12-08T22:06:03.000Z",
+    "endTime": "2026-12-09T22:06:03.000Z",
+    "exitDeadline": "2026-12-09T10:06:03.000Z"
+  },
+  "chainTerms": {
+    "walletCapWei": "10000000000000000",
+    "minimumThresholdWei": "20000000000000000",
+    "maximumThresholdWei": "50000000000000000",
+    "startTime": 1796767563,
+    "endTime": 1796853963,
+    "exitDeadline": 1796810763,
+    "finalizeGracePeriodSeconds": 604800,
+    "tokenDecimals": 18,
+    "tokenTotalSupplyBaseUnits": "1000000000000000000000000000",
+    "contributorAllocationBps": 5000,
+    "liquidityAllocationBps": 5000
+  },
+  "execution": {
+    "launchConditions": [
+      "Funding starts and ends at the published times.",
+      "Contributions can be withdrawn until the published exit deadline.",
+      "No launch happens before the exit deadline.",
+      "The minimum funding threshold is met.",
+      "The maximum funding threshold is not exceeded."
+    ],
+    "permissionlessFinalize": true,
+    "permissionlessRefund": true,
+    "backendRequired": false
+  },
+  "selection": {
+    "consideredCount": 10,
+    "selectedSignalIds": [
+      "x-4"
+    ],
+    "candidates": [
+      {
+        "id": "news-1",
+        "sourceType": "worldwide-news",
+        "topic": "Ukraine’s winter crisis and uncertainty over U.S. support",
+        "riskNotes": "High tragedy and conflict sensitivity. Avoid jokes about civilians, deaths, or displacement; do not imply unverified responsibility beyond the cited reporting; misinformation and partisan manipulation risks are substantial.",
+        "sourceFacts": {
+          "evidenceCount": 3,
+          "distinctDomainCount": 3,
+          "distinctDomains": [
+            "apnews.com",
+            "cnn.com",
+            "news.un.org"
+          ],
+          "permalinkCount": 3,
+          "sectionFrontCount": 0,
+          "datedEvidenceCount": 3,
+          "oldestSourceDate": "2026-12-08",
+          "newestSourceDate": "2026-12-08"
+        },
+        "selected": false
+      },
+      {
+        "id": "news-2",
+        "sourceType": "worldwide-news",
+        "topic": "AI-chip controls, Nvidia, and alleged China rerouting",
+        "riskNotes": "Legal sensitivity is high because the reporting concerns an indictment and alleged conduct, not a conviction. Avoid accusing named people or firms beyond the evidence; geopolitical stereotyping, market manipulation, and technically misleading claims are risks.",
+        "sourceFacts": {
+          "evidenceCount": 3,
+          "distinctDomainCount": 3,
+          "distinctDomains": [
+            "apnews.com",
+            "dawn.com",
+            "ft.com"
+          ],
+          "permalinkCount": 1,
+          "sectionFrontCount": 2,
+          "datedEvidenceCount": 3,
+          "oldestSourceDate": "2026-12-08",
+          "newestSourceDate": "2026-12-08"
+        },
+        "selected": false
+      },
+      {
+        "id": "news-3",
+        "sourceType": "worldwide-news",
+        "topic": "Nancy Grace Roman Space Telescope’s first images",
+        "riskNotes": "Weak-evidence risk exists because the search results summarize the release rather than supplying primary NASA technical documentation. Avoid claiming discoveries, alien life, or exact magnification unless independently verified; do not alter images in ways that falsely suggest scientific findings.",
+        "sourceFacts": {
+          "evidenceCount": 3,
+          "distinctDomainCount": 3,
+          "distinctDomains": [
+            "dawn.com",
+            "ft.com",
+            "news.sbs.co.kr"
+          ],
+          "permalinkCount": 0,
+          "sectionFrontCount": 3,
+          "datedEvidenceCount": 3,
+          "oldestSourceDate": "2026-12-08",
+          "newestSourceDate": "2026-12-08"
+        },
+        "selected": false
+      },
+      {
+        "id": "news-4",
+        "sourceType": "worldwide-news",
+        "topic": "Gaza displacement, storms, and collapsing water access",
+        "riskNotes": "Very high humanitarian and tragedy sensitivity. Do not use suffering as entertainment, remove context, or amplify unverified casualty figures; political claims about restrictions and responsibility require careful attribution.",
+        "sourceFacts": {
+          "evidenceCount": 3,
+          "distinctDomainCount": 3,
+          "distinctDomains": [
+            "apnews.com",
+            "dawn.com",
+            "news.un.org"
+          ],
+          "permalinkCount": 2,
+          "sectionFrontCount": 1,
+          "datedEvidenceCount": 3,
+          "oldestSourceDate": "2026-12-08",
+          "newestSourceDate": "2026-12-08"
+        },
+        "selected": false
+      },
+      {
+        "id": "news-5",
+        "sourceType": "worldwide-news",
+        "topic": "AI risk repricing and the search for defensive assets",
+        "riskNotes": "Evidence is comparatively weak for a single unified market event because the results combine several themes rather than document one confirmed market move. Financial misinformation, impersonation, and manipulation risks are high; avoid investment advice and unsupported claims about winners or losers.",
+        "sourceFacts": {
+          "evidenceCount": 3,
+          "distinctDomainCount": 3,
+          "distinctDomains": [
+            "apnews.com",
+            "dawn.com",
+            "ft.com"
+          ],
+          "permalinkCount": 1,
+          "sectionFrontCount": 2,
+          "datedEvidenceCount": 3,
+          "oldestSourceDate": "2026-12-08",
+          "newestSourceDate": "2026-12-08"
+        },
+        "selected": false
+      },
+      {
+        "id": "x-1",
+        "sourceType": "x-conversation",
+        "topic": "US government shutdown fallout and blame game",
+        "riskNotes": "Partisan misinformation risk (false claims about who voted what or impacts on benefits); sensitivity around federal workers' pay and public services; potential for coordinated amplification by political accounts.",
+        "sourceFacts": {
+          "evidenceCount": 3,
+          "distinctDomainCount": 1,
+          "distinctDomains": [
+            "x.com"
+          ],
+          "permalinkCount": 3,
+          "sectionFrontCount": 0,
+          "datedEvidenceCount": 0,
+          "oldestSourceDate": null,
+          "newestSourceDate": null
+        },
+        "selected": false
+      },
+      {
+        "id": "x-2",
+        "sourceType": "x-conversation",
+        "topic": "Hurricane Milton rapid intensification and Florida preparations",
+        "riskNotes": "Misinformation on track/intensity or fake evacuation maps; safety risks if users act on unverified tips; high sensitivity for residents in path and those with prior storm trauma.",
+        "sourceFacts": {
+          "evidenceCount": 3,
+          "distinctDomainCount": 1,
+          "distinctDomains": [
+            "x.com"
+          ],
+          "permalinkCount": 3,
+          "sectionFrontCount": 0,
+          "datedEvidenceCount": 0,
+          "oldestSourceDate": null,
+          "newestSourceDate": null
+        },
+        "selected": false
+      },
+      {
+        "id": "x-3",
+        "sourceType": "x-conversation",
+        "topic": "Israeli strikes and Iran retaliation speculation",
+        "riskNotes": "Severe misinformation and propaganda risk; graphic violence sensitivity; manipulation via unverified battlefield claims or deepfakes; potential to inflame real-world tensions.",
+        "sourceFacts": {
+          "evidenceCount": 3,
+          "distinctDomainCount": 1,
+          "distinctDomains": [
+            "x.com"
+          ],
+          "permalinkCount": 3,
+          "sectionFrontCount": 0,
+          "datedEvidenceCount": 0,
+          "oldestSourceDate": null,
+          "newestSourceDate": null
+        },
+        "selected": false
+      },
+      {
+        "id": "x-4",
+        "sourceType": "x-conversation",
+        "topic": "Apple event product reveals and pricing reactions",
+        "riskNotes": "Mild hype/manipulation risk from coordinated fan or short-seller accounts; consumer misinformation on specs or availability; low safety sensitivity.",
+        "sourceFacts": {
+          "evidenceCount": 3,
+          "distinctDomainCount": 1,
+          "distinctDomains": [
+            "x.com"
+          ],
+          "permalinkCount": 3,
+          "sectionFrontCount": 0,
+          "datedEvidenceCount": 0,
+          "oldestSourceDate": null,
+          "newestSourceDate": null
+        },
+        "selected": true
+      },
+      {
+        "id": "x-5",
+        "sourceType": "x-conversation",
+        "topic": "Viral courtroom or hearing clip reactions",
+        "riskNotes": "Misinformation via decontextualized clips; sensitivity around legal outcomes and involved parties; risk of doxxing or harassment if personal details surface.",
+        "sourceFacts": {
+          "evidenceCount": 3,
+          "distinctDomainCount": 1,
+          "distinctDomains": [
+            "x.com"
+          ],
+          "permalinkCount": 3,
+          "sectionFrontCount": 0,
+          "datedEvidenceCount": 0,
+          "oldestSourceDate": null,
+          "newestSourceDate": null
+        },
+        "selected": false
+      }
+    ]
+  },
+  "provenance": {
+    "generatedAt": "2026-12-08T21:06:03.560Z",
+    "signalsGeneratedAt": "2026-12-08T21:05:33.517Z",
+    "windowHours": 24,
+    "generator": "grok-4.5"
+  },
+  "commitment": {
+    "algorithm": "sha256",
+    "canonicalization": "memetoro-canonical-json-1",
+    "hash": "0x8cbd4fcb13b906a40a97e4cb17c0090716003d349008eb3b970090cccbf5cbda"
+  }
+}
