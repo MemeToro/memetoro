@@ -1,0 +1,228 @@
+{
+  "schemaVersion": "0.4.0",
+  "kind": "memetoro.launch-manifest",
+  "status": "testnet",
+  "concept": {
+    "name": "Cosmic Window",
+    "symbol": "CWINDOW",
+    "summary": "A light, remixable science meme built on fresh space-telescope imagery and the ‘new window on the universe’ hook—wide cosmic visuals, curious discovery energy, no tragedy or politics.",
+    "marketReasoning": "news-4 is the only cluster with genuine low-harm meme assets: shareable telescope imagery, clear linguistic hooks (‘new window on the universe,’ hidden ocean forest), and optional remote data-center contrast, without relying on conflict, sanctions, or victim narratives. Other signals center on humanitarian tragedy, export-control geopolitics, or sensitive real-person/religious performance contexts that fail the remix-and-safety bar.",
+    "riskAssessment": "Low tragedy and harassment risk if kept to generic space/ocean visuals and avoids fake NASA claims, overstated ‘100x’ figures, or settled-discovery framing. Do not impersonate scientists or officials, invent findings, or tie the concept to guaranteed returns or political chip/sanctions stories."
+  },
+  "visual": {
+    "prompt": "An original meme illustration for \"Cosmic Window\". A light, remixable science meme built on fresh space-telescope imagery and the ‘new window on the universe’ hook—wide cosmic visuals, curious discovery energy, no tragedy or politics. Bold, friendly cartoon style with clean shapes, bright colours, and a plain background. Do not include any text, letters, numbers, logos, watermarks, flags, or brand marks. Do not depict real or recognisable people, including politicians and celebrities. No violence, weapons, injury, or distressing imagery.",
+    "revisedPrompt": null,
+    "generator": "grok-imagine-image-2.0",
+    "image": {
+      "uri": "../images/904e63d14d4c0935293f3e5dd68638113e13aba747c5516d53d5abcafd896143.jpg",
+      "sha256": "0x904e63d14d4c0935293f3e5dd68638113e13aba747c5516d53d5abcafd896143",
+      "mediaType": "image/jpeg",
+      "byteLength": 302355
+    }
+  },
+  "evidence": [
+    {
+      "url": "https://www.dawn.com/world/2026-12-08",
+      "linkType": "section",
+      "title": "News Archives for World - 2026-12-08 - DAWN.COM",
+      "publishedDate": "2026-12-08",
+      "account": null,
+      "note": null
+    },
+    {
+      "url": "https://news.sbs.co.kr/english/newsflash.do?pageIdx=13&pageDate=20261208",
+      "linkType": "section",
+      "title": "Latest News | SBS NEWS",
+      "publishedDate": "2026-12-08",
+      "account": null,
+      "note": null
+    },
+    {
+      "url": "https://www.euronews.com/2026/12/08",
+      "linkType": "permalink",
+      "title": "News 8 December 2026 - Archive Euronews",
+      "publishedDate": "2026-12-08",
+      "account": null,
+      "note": null
+    }
+  ],
+  "sourceFacts": {
+    "evidenceCount": 3,
+    "distinctDomainCount": 3,
+    "distinctDomains": [
+      "dawn.com",
+      "euronews.com",
+      "news.sbs.co.kr"
+    ],
+    "permalinkCount": 1,
+    "sectionFrontCount": 2,
+    "datedEvidenceCount": 3,
+    "oldestSourceDate": "2026-12-08",
+    "newestSourceDate": "2026-12-08"
+  },
+  "token": {
+    "totalSupply": "1000000000",
+    "contributorAllocationPercent": 50,
+    "liquidityAllocationPercent": 50,
+    "insiderAllocationPercent": 0
+  },
+  "funding": {
+    "asset": "BNB",
+    "walletCap": "0.01",
+    "minimumThreshold": "0.02",
+    "maximumThreshold": "0.05",
+    "startTime": "2026-12-08T19:03:42.000Z",
+    "endTime": "2026-12-09T19:03:42.000Z",
+    "exitDeadline": "2026-12-09T07:03:42.000Z"
+  },
+  "chainTerms": {
+    "walletCapWei": "10000000000000000",
+    "minimumThresholdWei": "20000000000000000",
+    "maximumThresholdWei": "50000000000000000",
+    "startTime": 1796756622,
+    "endTime": 1796843022,
+    "exitDeadline": 1796799822,
+    "finalizeGracePeriodSeconds": 604800,
+    "tokenDecimals": 18,
+    "tokenTotalSupplyBaseUnits": "1000000000000000000000000000",
+    "contributorAllocationBps": 5000,
+    "liquidityAllocationBps": 5000
+  },
+  "execution": {
+    "launchConditions": [
+      "Funding starts and ends at the published times.",
+      "Contributions can be withdrawn until the published exit deadline.",
+      "No launch happens before the exit deadline.",
+      "The minimum funding threshold is met.",
+      "The maximum funding threshold is not exceeded."
+    ],
+    "permissionlessFinalize": true,
+    "permissionlessRefund": true,
+    "backendRequired": false
+  },
+  "selection": {
+    "consideredCount": 5,
+    "selectedSignalIds": [
+      "news-4"
+    ],
+    "candidates": [
+      {
+        "id": "news-1",
+        "sourceType": "worldwide-news",
+        "topic": "AI chips, export controls, and security scrutiny",
+        "riskNotes": "High risk of oversimplifying complex export controls or implying wrongdoing by Nvidia without substantiated findings. AI-encryption claims require careful qualification, and national-security framing can invite manipulation or xenophobic narratives.",
+        "sourceFacts": {
+          "evidenceCount": 3,
+          "distinctDomainCount": 3,
+          "distinctDomains": [
+            "apnews.com",
+            "dawn.com",
+            "news.sbs.co.kr"
+          ],
+          "permalinkCount": 1,
+          "sectionFrontCount": 2,
+          "datedEvidenceCount": 3,
+          "oldestSourceDate": "2026-12-08",
+          "newestSourceDate": "2026-12-08"
+        },
+        "selected": false
+      },
+      {
+        "id": "news-2",
+        "sourceType": "worldwide-news",
+        "topic": "Humanitarian crises and attacks on civilian infrastructure",
+        "riskNotes": "Very high tragedy and exploitation risk. Do not use graphic images, identifiable victims, unverified casualty figures, or humor. Conflict footage is especially vulnerable to old, miscaptioned, and AI-generated material.",
+        "sourceFacts": {
+          "evidenceCount": 4,
+          "distinctDomainCount": 4,
+          "distinctDomains": [
+            "cnn.com",
+            "dawn.com",
+            "democracynow.org",
+            "news.un.org"
+          ],
+          "permalinkCount": 3,
+          "sectionFrontCount": 1,
+          "datedEvidenceCount": 4,
+          "oldestSourceDate": "2026-12-08",
+          "newestSourceDate": "2026-12-08"
+        },
+        "selected": false
+      },
+      {
+        "id": "news-3",
+        "sourceType": "worldwide-news",
+        "topic": "Iran sanctions, shipping security, and energy markets",
+        "riskNotes": "Sanctions allegations are legally and politically sensitive and should be attributed rather than stated as proven criminal conduct. Avoid market manipulation, false claims about oil prices, and ethnic or religious generalizations.",
+        "sourceFacts": {
+          "evidenceCount": 4,
+          "distinctDomainCount": 4,
+          "distinctDomains": [
+            "apnews.com",
+            "dawn.com",
+            "news.sbs.co.kr",
+            "sandiegouniontribune.com"
+          ],
+          "permalinkCount": 2,
+          "sectionFrontCount": 2,
+          "datedEvidenceCount": 4,
+          "oldestSourceDate": "2026-12-08",
+          "newestSourceDate": "2026-12-08"
+        },
+        "selected": false
+      },
+      {
+        "id": "news-4",
+        "sourceType": "worldwide-news",
+        "topic": "Space imagery, ocean discovery, and AI infrastructure",
+        "riskNotes": "The “100 times” telescope claim appears in a secondary report and should not be amplified without primary NASA verification. Avoid fabricating scientific interpretations or presenting preliminary mapping as a fully settled discovery.",
+        "sourceFacts": {
+          "evidenceCount": 3,
+          "distinctDomainCount": 3,
+          "distinctDomains": [
+            "dawn.com",
+            "euronews.com",
+            "news.sbs.co.kr"
+          ],
+          "permalinkCount": 1,
+          "sectionFrontCount": 2,
+          "datedEvidenceCount": 3,
+          "oldestSourceDate": "2026-12-08",
+          "newestSourceDate": "2026-12-08"
+        },
+        "selected": true
+      },
+      {
+        "id": "news-5",
+        "sourceType": "worldwide-news",
+        "topic": "Viral music, Vatican performance, and awards-season culture",
+        "riskNotes": "Use only licensed or platform-authorized clips and do not misrepresent religious figures’ participation. Performance context, translation, and cultural ownership should be preserved; avoid turning faith traditions or performers into caricatures.",
+        "sourceFacts": {
+          "evidenceCount": 2,
+          "distinctDomainCount": 2,
+          "distinctDomains": [
+            "apnews.com",
+            "dawn.com"
+          ],
+          "permalinkCount": 1,
+          "sectionFrontCount": 1,
+          "datedEvidenceCount": 2,
+          "oldestSourceDate": "2026-12-08",
+          "newestSourceDate": "2026-12-08"
+        },
+        "selected": false
+      }
+    ]
+  },
+  "provenance": {
+    "generatedAt": "2026-12-08T18:03:42.596Z",
+    "signalsGeneratedAt": "2026-12-08T18:03:20.591Z",
+    "windowHours": 24,
+    "generator": "grok-4.5"
+  },
+  "commitment": {
+    "algorithm": "sha256",
+    "canonicalization": "memetoro-canonical-json-1",
+    "hash": "0x7d59b91389458f145b14d515050fac3419e2e78e03a34ff879315c2666420fbd"
+  }
+}
