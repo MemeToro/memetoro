@@ -1,0 +1,16 @@
+.env
+.env.*
+!.env.example
+node_modules
+**/cache
+**/broadcast
+**/out
+**/.git
+.git
+agent/pipeline/output
+agent/data-sources/**/output
+coverage
+.nyc_output
+.idea
+.vscode
+*.local-deployment.json

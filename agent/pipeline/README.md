@@ -94,7 +94,7 @@ The permalink-against-section-front split uses a documented heuristic in `lib/ut
 
 ## Deliberately deferred
 
-- Hourly scheduling and retries. A single window can be produced with `node agent/run-window.mjs`.
+- Retries and overlap policy. A single window is `node agent/run-window.mjs`; the hourly host+chain path is `node agent/run-hourly.mjs`.
 - A dedicated market-data connector.
 - Symbol and name collision checking against existing tokens.
 - Evidence liveness checking.

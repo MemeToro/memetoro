@@ -1,5 +1,24 @@
 # Development Log
 
+## 2026-12-08 — Hourly Railway Orchestrator
+
+### Completed
+
+- Added `agent/run-hourly.mjs`: one process produces a live (or dry-run) window, commits the new `published/` files to GitHub through the Git Data API, waits until the raw URL returns 200, then broadcasts `PublishWindow.s.sol`.
+- Added `Dockerfile` and `railway.toml` with cron `0 * * * *` UTC so Railway can run that process hourly and exit.
+- Documented the required Railway / GitHub env vars in `.env.example`.
+
+### Decisions
+
+- Host via the GitHub API rather than `git push` from the container, so a Docker image without a writable clone still works.
+- Keep GitHub raw as the public URL for now; R2/S3 can replace it later without changing the on-chain factory.
+
+### Known limitations
+
+- Hourly runs can open overlapping 24-hour funding windows; the factory allows that.
+- The website listing page still lives in a separate repository.
+- The launch executor is still a mock.
+
 ## 2026-10-26 — Images, Factory, and a Single Window
 
 ### Completed

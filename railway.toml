@@ -1,0 +1,9 @@
+[build]
+builder = "DOCKERFILE"
+dockerfilePath = "Dockerfile"
+
+[deploy]
+# Hourly in UTC. Process must exit or the next run is skipped.
+cronSchedule = "0 * * * *"
+restartPolicyType = "NEVER"
+startCommand = "node agent/run-hourly.mjs"
