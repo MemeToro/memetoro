@@ -1,0 +1,217 @@
+{
+  "schemaVersion": "0.4.0",
+  "kind": "memetoro.launch-manifest",
+  "status": "testnet",
+  "concept": {
+    "name": "Roman First Light",
+    "symbol": "RFL",
+    "summary": "A light, remixable space-meme built on the Nancy Grace Roman Space Telescope’s first public images—deep-field visuals, scale gags, and “new window on the universe” reaction formats without political or tragedy hooks.",
+    "marketReasoning": "Among the supplied signals, only the Roman telescope story combines clear positive cultural reach with distinctive, non-violent visual hooks (first-light imagery, galaxy scale comparisons, before/after framing). Conflict, sanctions, humanitarian-attack, and indictment-driven chip stories carry high harm, stereotyping, or market-manipulation risk and are unsuitable. This concept stays tied to the science-and-imagery angle in news-4.",
+    "riskAssessment": "Low relative harm if claims stay with official first-image framing and avoid fake discoveries, doctored “raw” photos, or overstated capabilities. Do not impersonate scientists or officials; keep scientific wording modest and non-sensational. No tragedy, hate, or guaranteed-profit angles."
+  },
+  "visual": {
+    "prompt": "An original meme illustration for \"Roman First Light\". A light, remixable space-meme built on the Nancy Grace Roman Space Telescope’s first public images—deep-field visuals, scale gags, and “new window on the universe” reaction formats without political or tragedy hooks. Bold, friendly cartoon style with clean shapes, bright colours, and a plain background. Do not include any text, letters, numbers, logos, watermarks, flags, or brand marks. Do not depict real or recognisable people, including politicians and celebrities. No violence, weapons, injury, or distressing imagery.",
+    "revisedPrompt": null,
+    "generator": "grok-imagine-image-2.0",
+    "image": {
+      "uri": "../images/347930a50833b6513c12d6b8d91a8a8d9381de2cc9608eef389ce6becc21e19f.jpg",
+      "sha256": "0x347930a50833b6513c12d6b8d91a8a8d9381de2cc9608eef389ce6becc21e19f",
+      "mediaType": "image/jpeg",
+      "byteLength": 268887
+    }
+  },
+  "evidence": [
+    {
+      "url": "https://www.dawn.com/world/2026-12-08",
+      "linkType": "section",
+      "title": "News Archives for World - 2026-12-08 - DAWN.COM",
+      "publishedDate": "2026-12-08",
+      "account": null,
+      "note": null
+    },
+    {
+      "url": "https://news.sbs.co.kr/english/newsflash.do?pageIdx=13&pageDate=20261208",
+      "linkType": "section",
+      "title": "Latest News | SBS NEWS",
+      "publishedDate": "2026-12-08",
+      "account": null,
+      "note": null
+    }
+  ],
+  "sourceFacts": {
+    "evidenceCount": 2,
+    "distinctDomainCount": 2,
+    "distinctDomains": [
+      "dawn.com",
+      "news.sbs.co.kr"
+    ],
+    "permalinkCount": 0,
+    "sectionFrontCount": 2,
+    "datedEvidenceCount": 2,
+    "oldestSourceDate": "2026-12-08",
+    "newestSourceDate": "2026-12-08"
+  },
+  "token": {
+    "totalSupply": "1000000000",
+    "contributorAllocationPercent": 50,
+    "liquidityAllocationPercent": 50,
+    "insiderAllocationPercent": 0
+  },
+  "funding": {
+    "asset": "BNB",
+    "walletCap": "0.01",
+    "minimumThreshold": "0.02",
+    "maximumThreshold": "0.05",
+    "startTime": "2026-12-08T21:05:00.000Z",
+    "endTime": "2026-12-09T21:05:00.000Z",
+    "exitDeadline": "2026-12-09T09:05:00.000Z"
+  },
+  "chainTerms": {
+    "walletCapWei": "10000000000000000",
+    "minimumThresholdWei": "20000000000000000",
+    "maximumThresholdWei": "50000000000000000",
+    "startTime": 1796763900,
+    "endTime": 1796850300,
+    "exitDeadline": 1796807100,
+    "finalizeGracePeriodSeconds": 604800,
+    "tokenDecimals": 18,
+    "tokenTotalSupplyBaseUnits": "1000000000000000000000000000",
+    "contributorAllocationBps": 5000,
+    "liquidityAllocationBps": 5000
+  },
+  "execution": {
+    "launchConditions": [
+      "Funding starts and ends at the published times.",
+      "Contributions can be withdrawn until the published exit deadline.",
+      "No launch happens before the exit deadline.",
+      "The minimum funding threshold is met.",
+      "The maximum funding threshold is not exceeded."
+    ],
+    "permissionlessFinalize": true,
+    "permissionlessRefund": true,
+    "backendRequired": false
+  },
+  "selection": {
+    "consideredCount": 5,
+    "selectedSignalIds": [
+      "news-4"
+    ],
+    "candidates": [
+      {
+        "id": "news-1",
+        "sourceType": "worldwide-news",
+        "topic": "U.S.–Iran sanctions and escalation",
+        "riskNotes": "High risk of war propaganda, misinformation, ethnic or national stereotyping, and market manipulation. Claims about covert shipping networks and military escalation require careful attribution; avoid humor that trivializes conflict or civilian harm.",
+        "sourceFacts": {
+          "evidenceCount": 3,
+          "distinctDomainCount": 3,
+          "distinctDomains": [
+            "apnews.com",
+            "euronews.com",
+            "itv.com"
+          ],
+          "permalinkCount": 3,
+          "sectionFrontCount": 0,
+          "datedEvidenceCount": 3,
+          "oldestSourceDate": "2026-12-08",
+          "newestSourceDate": "2026-12-08"
+        },
+        "selected": false
+      },
+      {
+        "id": "news-2",
+        "sourceType": "worldwide-news",
+        "topic": "Nvidia chips, China, and export-control enforcement",
+        "riskNotes": "The allegations are legal claims, not convictions. Risks include defamation, misidentifying companies or individuals, national-origin stereotyping, export-control misinformation, and attempts to move semiconductor stocks through sensational claims.",
+        "sourceFacts": {
+          "evidenceCount": 3,
+          "distinctDomainCount": 3,
+          "distinctDomains": [
+            "apnews.com",
+            "dawn.com",
+            "news.sbs.co.kr"
+          ],
+          "permalinkCount": 1,
+          "sectionFrontCount": 2,
+          "datedEvidenceCount": 3,
+          "oldestSourceDate": "2026-12-08",
+          "newestSourceDate": "2026-12-08"
+        },
+        "selected": false
+      },
+      {
+        "id": "news-3",
+        "sourceType": "worldwide-news",
+        "topic": "Attacks on healthcare and humanitarian crises",
+        "riskNotes": "Extreme sensitivity because the topic involves war, hospitals, displacement, and civilian harm. Images may be graphic or decontextualized; misinformation, partisan manipulation, hate speech, and trivialization risks are substantial.",
+        "sourceFacts": {
+          "evidenceCount": 3,
+          "distinctDomainCount": 3,
+          "distinctDomains": [
+            "dawn.com",
+            "euronews.com",
+            "mcall.com"
+          ],
+          "permalinkCount": 2,
+          "sectionFrontCount": 1,
+          "datedEvidenceCount": 3,
+          "oldestSourceDate": "2026-12-08",
+          "newestSourceDate": "2026-12-08"
+        },
+        "selected": false
+      },
+      {
+        "id": "news-4",
+        "sourceType": "worldwide-news",
+        "topic": "Nancy Grace Roman Space Telescope’s first images",
+        "riskNotes": "Avoid falsely labeling preliminary observations as discoveries, overstating the telescope’s capabilities, or using edited images as if they were raw photographs. Scientific claims should remain tied to NASA or reputable reporting.",
+        "sourceFacts": {
+          "evidenceCount": 2,
+          "distinctDomainCount": 2,
+          "distinctDomains": [
+            "dawn.com",
+            "news.sbs.co.kr"
+          ],
+          "permalinkCount": 0,
+          "sectionFrontCount": 2,
+          "datedEvidenceCount": 2,
+          "oldestSourceDate": "2026-12-08",
+          "newestSourceDate": "2026-12-08"
+        },
+        "selected": true
+      },
+      {
+        "id": "news-5",
+        "sourceType": "worldwide-news",
+        "topic": "Viral cross-cultural music and Vatican concert moments",
+        "riskNotes": "Do not infer cultural ownership, religious endorsement, or audience sentiment beyond the reporting. Avoid mocking faith, national identity, or performers; verify view counts because platform metrics change and can be misreported.",
+        "sourceFacts": {
+          "evidenceCount": 3,
+          "distinctDomainCount": 3,
+          "distinctDomains": [
+            "apnews.com",
+            "euronews.com",
+            "news.sbs.co.kr"
+          ],
+          "permalinkCount": 2,
+          "sectionFrontCount": 1,
+          "datedEvidenceCount": 3,
+          "oldestSourceDate": "2026-12-08",
+          "newestSourceDate": "2026-12-08"
+        },
+        "selected": false
+      }
+    ]
+  },
+  "provenance": {
+    "generatedAt": "2026-12-08T20:05:00.048Z",
+    "signalsGeneratedAt": "2026-12-08T20:04:33.568Z",
+    "windowHours": 24,
+    "generator": "grok-4.5"
+  },
+  "commitment": {
+    "algorithm": "sha256",
+    "canonicalization": "memetoro-canonical-json-1",
+    "hash": "0x2f76c52204a19acb26ed7f36be597e450a0f342cb0afd5c4da1d63908d2001da"
+  }
+}
