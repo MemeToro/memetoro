@@ -1,0 +1,227 @@
+{
+  "schemaVersion": "0.4.0",
+  "kind": "memetoro.launch-manifest",
+  "status": "testnet",
+  "concept": {
+    "name": "Roman Wideview",
+    "symbol": "ROMAN",
+    "summary": "A light visual meme on the Nancy Grace Roman Space Telescope’s first deep-field images and jokes about a viewpoint far wider than everyday life.",
+    "marketReasoning": "news-1 is the clearest remixable concept: striking first-look space imagery, broad culture-and-science interest, and easy templates (before/after, ordinary vs cosmic scale, “100× wider” reactions) without relying on tragedy, markets, or geopolitics.",
+    "riskAssessment": "Low harm if kept to reported imagery and playful scale jokes; avoid fabricated telescope images, overstated scientific claims, or treating early releases as proof of extraordinary findings."
+  },
+  "visual": {
+    "prompt": "An original meme illustration for \"Roman Wideview\". A light visual meme on the Nancy Grace Roman Space Telescope’s first deep-field images and jokes about a viewpoint far wider than everyday life. Bold, friendly cartoon style with clean shapes, bright colours, and a plain background. Do not include any text, letters, numbers, logos, watermarks, flags, or brand marks. Do not depict real or recognisable people, including politicians and celebrities. No violence, weapons, injury, or distressing imagery.",
+    "revisedPrompt": null,
+    "generator": "grok-imagine-image-2.0",
+    "image": {
+      "uri": "../images/acaad787e6f1cba124f6df0aff2d2c999de8e933ec12fc5cbdcfca4b8464966b.jpg",
+      "sha256": "0xacaad787e6f1cba124f6df0aff2d2c999de8e933ec12fc5cbdcfca4b8464966b",
+      "mediaType": "image/jpeg",
+      "byteLength": 243554
+    }
+  },
+  "evidence": [
+    {
+      "url": "https://www.ft.com/news-feed?filterBy=NDI=-VG9waWNz,TnN0ZWluX0dMX0NO-R0w=,Nw==-R2VucmVz&page=1",
+      "linkType": "section",
+      "title": "News Feed | Financial Times",
+      "publishedDate": "2026-12-08",
+      "account": null,
+      "note": null
+    },
+    {
+      "url": "https://www.dawn.com/world/2026-12-08",
+      "linkType": "section",
+      "title": "News Archives for World - 2026-12-08 - DAWN.COM",
+      "publishedDate": "2026-12-08",
+      "account": null,
+      "note": null
+    },
+    {
+      "url": "https://news.sbs.co.kr/english/newsflash.do?pageIdx=13&pageDate=20261208",
+      "linkType": "section",
+      "title": "Latest News | SBS NEWS",
+      "publishedDate": "2026-12-08",
+      "account": null,
+      "note": null
+    }
+  ],
+  "sourceFacts": {
+    "evidenceCount": 3,
+    "distinctDomainCount": 3,
+    "distinctDomains": [
+      "dawn.com",
+      "ft.com",
+      "news.sbs.co.kr"
+    ],
+    "permalinkCount": 0,
+    "sectionFrontCount": 3,
+    "datedEvidenceCount": 3,
+    "oldestSourceDate": "2026-12-08",
+    "newestSourceDate": "2026-12-08"
+  },
+  "token": {
+    "totalSupply": "1000000000",
+    "contributorAllocationPercent": 50,
+    "liquidityAllocationPercent": 50,
+    "insiderAllocationPercent": 0
+  },
+  "funding": {
+    "asset": "BNB",
+    "walletCap": "0.01",
+    "minimumThreshold": "0.02",
+    "maximumThreshold": "0.05",
+    "startTime": "2026-12-08T16:03:51.000Z",
+    "endTime": "2026-12-09T16:03:51.000Z",
+    "exitDeadline": "2026-12-09T04:03:51.000Z"
+  },
+  "chainTerms": {
+    "walletCapWei": "10000000000000000",
+    "minimumThresholdWei": "20000000000000000",
+    "maximumThresholdWei": "50000000000000000",
+    "startTime": 1796745831,
+    "endTime": 1796832231,
+    "exitDeadline": 1796789031,
+    "finalizeGracePeriodSeconds": 604800,
+    "tokenDecimals": 18,
+    "tokenTotalSupplyBaseUnits": "1000000000000000000000000000",
+    "contributorAllocationBps": 5000,
+    "liquidityAllocationBps": 5000
+  },
+  "execution": {
+    "launchConditions": [
+      "Funding starts and ends at the published times.",
+      "Contributions can be withdrawn until the published exit deadline.",
+      "No launch happens before the exit deadline.",
+      "The minimum funding threshold is met.",
+      "The maximum funding threshold is not exceeded."
+    ],
+    "permissionlessFinalize": true,
+    "permissionlessRefund": true,
+    "backendRequired": false
+  },
+  "selection": {
+    "consideredCount": 5,
+    "selectedSignalIds": [
+      "news-1"
+    ],
+    "candidates": [
+      {
+        "id": "news-1",
+        "sourceType": "worldwide-news",
+        "topic": "Nancy Grace Roman Space Telescope’s first images",
+        "riskNotes": "Avoid presenting early images as proof of extraordinary scientific claims beyond what has been reported. Do not use fabricated telescope images or imply that speculative interpretations are established findings.",
+        "sourceFacts": {
+          "evidenceCount": 3,
+          "distinctDomainCount": 3,
+          "distinctDomains": [
+            "dawn.com",
+            "ft.com",
+            "news.sbs.co.kr"
+          ],
+          "permalinkCount": 0,
+          "sectionFrontCount": 3,
+          "datedEvidenceCount": 3,
+          "oldestSourceDate": "2026-12-08",
+          "newestSourceDate": "2026-12-08"
+        },
+        "selected": true
+      },
+      {
+        "id": "news-2",
+        "sourceType": "worldwide-news",
+        "topic": "AI-stock sell-off and global market rebound",
+        "riskNotes": "Market memes can mislead investors, amplify panic, or encourage reckless trading. Avoid implying that short-term price movements establish a durable trend or investment advice.",
+        "sourceFacts": {
+          "evidenceCount": 3,
+          "distinctDomainCount": 3,
+          "distinctDomains": [
+            "click2houston.com",
+            "fidelity.com",
+            "ft.com"
+          ],
+          "permalinkCount": 2,
+          "sectionFrontCount": 1,
+          "datedEvidenceCount": 3,
+          "oldestSourceDate": "2026-12-08",
+          "newestSourceDate": "2026-12-08"
+        },
+        "selected": false
+      },
+      {
+        "id": "news-3",
+        "sourceType": "worldwide-news",
+        "topic": "AI-chip controls and alleged rerouting through Europe",
+        "riskNotes": "Smuggling allegations and attribution require careful sourcing; avoid naming individuals or companies as criminally involved without evidence. The topic is geopolitically sensitive and can invite xenophobic framing or exaggerated claims about technology shortages.",
+        "sourceFacts": {
+          "evidenceCount": 3,
+          "distinctDomainCount": 3,
+          "distinctDomains": [
+            "bitdigest.substack.com",
+            "dawn.com",
+            "ft.com"
+          ],
+          "permalinkCount": 1,
+          "sectionFrontCount": 2,
+          "datedEvidenceCount": 3,
+          "oldestSourceDate": "2026-12-08",
+          "newestSourceDate": "2026-12-08"
+        },
+        "selected": false
+      },
+      {
+        "id": "news-4",
+        "sourceType": "worldwide-news",
+        "topic": "China–Russia coordination amid expanding humanitarian crises",
+        "riskNotes": "Very high risk of trivializing deaths, displacement, attacks, or alleged genocide. Misinformation, propaganda, graphic imagery, hate speech, and dehumanizing portrayals are major concerns; avoid meme treatment of individual victims or active conflicts.",
+        "sourceFacts": {
+          "evidenceCount": 3,
+          "distinctDomainCount": 3,
+          "distinctDomains": [
+            "dawn.com",
+            "justsecurity.org",
+            "news.un.org"
+          ],
+          "permalinkCount": 2,
+          "sectionFrontCount": 1,
+          "datedEvidenceCount": 3,
+          "oldestSourceDate": "2026-12-08",
+          "newestSourceDate": "2026-12-08"
+        },
+        "selected": false
+      },
+      {
+        "id": "news-5",
+        "sourceType": "worldwide-news",
+        "topic": "UK proposal to restrict social media for under-16s",
+        "riskNotes": "Policy details may still change, and the reported scope should not be treated as final law without primary confirmation. Avoid targeting minors, encouraging evasion, or making unsupported claims about safety, censorship, or political motives.",
+        "sourceFacts": {
+          "evidenceCount": 3,
+          "distinctDomainCount": 3,
+          "distinctDomains": [
+            "dawn.com",
+            "justsecurity.org",
+            "news.sbs.co.kr"
+          ],
+          "permalinkCount": 1,
+          "sectionFrontCount": 2,
+          "datedEvidenceCount": 3,
+          "oldestSourceDate": "2026-12-08",
+          "newestSourceDate": "2026-12-08"
+        },
+        "selected": false
+      }
+    ]
+  },
+  "provenance": {
+    "generatedAt": "2026-12-08T15:03:51.619Z",
+    "signalsGeneratedAt": "2026-12-08T15:03:37.962Z",
+    "windowHours": 24,
+    "generator": "grok-4.5"
+  },
+  "commitment": {
+    "algorithm": "sha256",
+    "canonicalization": "memetoro-canonical-json-1",
+    "hash": "0x299e9a07b3beb3bb646f70c94aefb85ad65ed4a95635164529be08cdfc057d28"
+  }
+}
