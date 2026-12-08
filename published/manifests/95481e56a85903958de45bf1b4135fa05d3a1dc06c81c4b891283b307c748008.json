@@ -1,0 +1,320 @@
+{
+  "schemaVersion": "0.4.0",
+  "kind": "memetoro.launch-manifest",
+  "status": "testnet",
+  "concept": {
+    "name": "Nano Banana",
+    "symbol": "BANANA",
+    "summary": "Playful meme around Google DeepMind’s Nano Banana 3 image model launch, leaning into banana emoji wordplay, precise-edit success/fail side-by-sides, and absurd product-name energy.",
+    "marketReasoning": "Signal x-2 shows a fresh official launch with immediate high engagement and built-in remix hooks (banana branding, layer/transparent-edit jokes, vs-other-AI comparisons) that are light, visual, and easily remixed without relying on tragedy or real-person impersonation.",
+    "riskAssessment": "Source notes AI editing misuse and hype risks; concept stays strictly humorous on the name and demo aesthetics, avoids capability guarantees, deepfake promotion, or profit claims."
+  },
+  "visual": {
+    "prompt": "An original meme illustration for \"Nano Banana\". Playful meme around Google DeepMind’s Nano Banana 3 image model launch, leaning into banana emoji wordplay, precise-edit success/fail side-by-sides, and absurd product-name energy. Bold, friendly cartoon style with clean shapes, bright colours, and a plain background. Do not include any text, letters, numbers, logos, watermarks, flags, or brand marks. Do not depict real or recognisable people, including politicians and celebrities. No violence, weapons, injury, or distressing imagery.",
+    "revisedPrompt": null,
+    "generator": "grok-imagine-image-2.0",
+    "image": {
+      "uri": "../images/6d3b2c596e87247af950bfa932186697b26f15c249a7c9b417f6d2d7b67ae0cb.jpg",
+      "sha256": "0x6d3b2c596e87247af950bfa932186697b26f15c249a7c9b417f6d2d7b67ae0cb",
+      "mediaType": "image/jpeg",
+      "byteLength": 247259
+    }
+  },
+  "evidence": [
+    {
+      "url": "https://x.com/GoogleDeepMind/status/2130347348953845824",
+      "linkType": "permalink",
+      "title": null,
+      "publishedDate": null,
+      "account": "@GoogleDeepMind",
+      "note": "Announcement video for Nano Banana 3 as most precise image model with object isolation and layers."
+    },
+    {
+      "url": "https://x.com/NanoBanana/status/2130347878157889653",
+      "linkType": "permalink",
+      "title": null,
+      "publishedDate": null,
+      "account": "@NanoBanana",
+      "note": "Introducing features like transparent backgrounds, 8K upscaling, multi-turn consistency."
+    },
+    {
+      "url": "https://x.com/sundarpichai/status/2130354457565421885",
+      "linkType": "permalink",
+      "title": null,
+      "publishedDate": null,
+      "account": "@sundarpichai",
+      "note": "CEO post detailing editing improvements and rollout in Gemini and Search."
+    }
+  ],
+  "sourceFacts": {
+    "evidenceCount": 3,
+    "distinctDomainCount": 1,
+    "distinctDomains": [
+      "x.com"
+    ],
+    "permalinkCount": 3,
+    "sectionFrontCount": 0,
+    "datedEvidenceCount": 0,
+    "oldestSourceDate": null,
+    "newestSourceDate": null
+  },
+  "token": {
+    "totalSupply": "1000000000",
+    "contributorAllocationPercent": 50,
+    "liquidityAllocationPercent": 50,
+    "insiderAllocationPercent": 0
+  },
+  "funding": {
+    "asset": "BNB",
+    "walletCap": "0.01",
+    "minimumThreshold": "0.02",
+    "maximumThreshold": "0.05",
+    "startTime": "2026-12-08T23:03:33.000Z",
+    "endTime": "2026-12-09T23:03:33.000Z",
+    "exitDeadline": "2026-12-09T11:03:33.000Z"
+  },
+  "chainTerms": {
+    "walletCapWei": "10000000000000000",
+    "minimumThresholdWei": "20000000000000000",
+    "maximumThresholdWei": "50000000000000000",
+    "startTime": 1796771013,
+    "endTime": 1796857413,
+    "exitDeadline": 1796814213,
+    "finalizeGracePeriodSeconds": 604800,
+    "tokenDecimals": 18,
+    "tokenTotalSupplyBaseUnits": "1000000000000000000000000000",
+    "contributorAllocationBps": 5000,
+    "liquidityAllocationBps": 5000
+  },
+  "execution": {
+    "launchConditions": [
+      "Funding starts and ends at the published times.",
+      "Contributions can be withdrawn until the published exit deadline.",
+      "No launch happens before the exit deadline.",
+      "The minimum funding threshold is met.",
+      "The maximum funding threshold is not exceeded."
+    ],
+    "permissionlessFinalize": true,
+    "permissionlessRefund": true,
+    "backendRequired": false
+  },
+  "selection": {
+    "consideredCount": 10,
+    "selectedSignalIds": [
+      "x-2"
+    ],
+    "candidates": [
+      {
+        "id": "news-1",
+        "sourceType": "worldwide-news",
+        "topic": "Nvidia, AI chips, and China export scrutiny",
+        "riskNotes": "Legal and reputational sensitivity is high: the indictment contains allegations, not a conviction. U.S.-China tensions and national-security framing can encourage misinformation or xenophobic narratives.",
+        "sourceFacts": {
+          "evidenceCount": 3,
+          "distinctDomainCount": 3,
+          "distinctDomains": [
+            "apnews.com",
+            "dawn.com",
+            "euronews.com"
+          ],
+          "permalinkCount": 2,
+          "sectionFrontCount": 1,
+          "datedEvidenceCount": 3,
+          "oldestSourceDate": "2026-12-08",
+          "newestSourceDate": "2026-12-08"
+        },
+        "selected": false
+      },
+      {
+        "id": "news-2",
+        "sourceType": "worldwide-news",
+        "topic": "Middle East escalation and humanitarian emergency",
+        "riskNotes": "Severe tragedy, graphic-content, misinformation, propaganda, sectarian hate, and manipulation risks. Casualty figures and responsibility for attacks may be disputed or change. Do not trivialize suffering or use victims as meme subjects.",
+        "sourceFacts": {
+          "evidenceCount": 3,
+          "distinctDomainCount": 3,
+          "distinctDomains": [
+            "apnews.com",
+            "mcall.com",
+            "newsday.com"
+          ],
+          "permalinkCount": 3,
+          "sectionFrontCount": 0,
+          "datedEvidenceCount": 3,
+          "oldestSourceDate": "2026-12-08",
+          "newestSourceDate": "2026-12-08"
+        },
+        "selected": false
+      },
+      {
+        "id": "news-3",
+        "sourceType": "worldwide-news",
+        "topic": "UK proposed social-media ban for under-16s",
+        "riskNotes": "Legal and political sensitivity is substantial. Claims about implementation, exemptions, enforcement, and effectiveness require care; avoid presenting the reported plan as already in force or implying that all young users behave alike.",
+        "sourceFacts": {
+          "evidenceCount": 3,
+          "distinctDomainCount": 3,
+          "distinctDomains": [
+            "dawn.com",
+            "euronews.com",
+            "mcall.com"
+          ],
+          "permalinkCount": 1,
+          "sectionFrontCount": 2,
+          "datedEvidenceCount": 3,
+          "oldestSourceDate": "2026-12-08",
+          "newestSourceDate": "2026-12-08"
+        },
+        "selected": false
+      },
+      {
+        "id": "news-4",
+        "sourceType": "worldwide-news",
+        "topic": "NASA Roman Space Telescope first images",
+        "riskNotes": "Weak evidence in the supplied results beyond headline-level descriptions; image captions, scientific significance, and release details should be verified before making precise claims. Avoid fabricated telescope images or overstated discoveries.",
+        "sourceFacts": {
+          "evidenceCount": 3,
+          "distinctDomainCount": 3,
+          "distinctDomains": [
+            "apnews.com",
+            "dawn.com",
+            "euronews.com"
+          ],
+          "permalinkCount": 2,
+          "sectionFrontCount": 1,
+          "datedEvidenceCount": 3,
+          "oldestSourceDate": "2026-12-08",
+          "newestSourceDate": "2026-12-08"
+        },
+        "selected": false
+      },
+      {
+        "id": "news-5",
+        "sourceType": "worldwide-news",
+        "topic": "Viral cross-cultural choir performance",
+        "riskNotes": "Verify the song’s identity, performers, licensing, view count, and cultural context. Avoid using sacred material disrespectfully or reducing Indian and religious traditions to exotic spectacle.",
+        "sourceFacts": {
+          "evidenceCount": 3,
+          "distinctDomainCount": 3,
+          "distinctDomains": [
+            "apnews.com",
+            "dawn.com",
+            "mcall.com"
+          ],
+          "permalinkCount": 1,
+          "sectionFrontCount": 2,
+          "datedEvidenceCount": 3,
+          "oldestSourceDate": "2026-12-08",
+          "newestSourceDate": "2026-12-08"
+        },
+        "selected": false
+      },
+      {
+        "id": "x-1",
+        "sourceType": "x-conversation",
+        "topic": "AOC announces 2028 US Senate run for Schumer's seat",
+        "riskNotes": "High political polarization risk; misinformation about motives, deal-making with Schumer, or policy records; sensitivity around identity politics, immigration stances, and primary challenges that could fuel harassment.",
+        "sourceFacts": {
+          "evidenceCount": 3,
+          "distinctDomainCount": 1,
+          "distinctDomains": [
+            "x.com"
+          ],
+          "permalinkCount": 3,
+          "sectionFrontCount": 0,
+          "datedEvidenceCount": 0,
+          "oldestSourceDate": null,
+          "newestSourceDate": null
+        },
+        "selected": false
+      },
+      {
+        "id": "x-2",
+        "sourceType": "x-conversation",
+        "topic": "Google DeepMind Nano Banana 3 AI image model launch",
+        "riskNotes": "AI-generated misinformation/deepfake risks from improved editing tools; potential copyright or misuse for fake images; hype manipulation around capabilities.",
+        "sourceFacts": {
+          "evidenceCount": 3,
+          "distinctDomainCount": 1,
+          "distinctDomains": [
+            "x.com"
+          ],
+          "permalinkCount": 3,
+          "sectionFrontCount": 0,
+          "datedEvidenceCount": 0,
+          "oldestSourceDate": null,
+          "newestSourceDate": null
+        },
+        "selected": true
+      },
+      {
+        "id": "x-3",
+        "sourceType": "x-conversation",
+        "topic": "NYC subway crime and violence debates",
+        "riskNotes": "Racial/sensitive crime framing risks stoking division or stereotypes; misinformation on stats or incidents; potential to inspire copycat fear or vigilantism; graphic violence descriptions.",
+        "sourceFacts": {
+          "evidenceCount": 3,
+          "distinctDomainCount": 1,
+          "distinctDomains": [
+            "x.com"
+          ],
+          "permalinkCount": 3,
+          "sectionFrontCount": 0,
+          "datedEvidenceCount": 0,
+          "oldestSourceDate": null,
+          "newestSourceDate": null
+        },
+        "selected": false
+      },
+      {
+        "id": "x-4",
+        "sourceType": "x-conversation",
+        "topic": "Pearl Harbor 85th anniversary remembrance",
+        "riskNotes": "Low manipulation risk but sensitivity around historical trauma, war, and any politicized modern parallels; potential for conspiracy adjacent claims about the event.",
+        "sourceFacts": {
+          "evidenceCount": 3,
+          "distinctDomainCount": 1,
+          "distinctDomains": [
+            "x.com"
+          ],
+          "permalinkCount": 3,
+          "sectionFrontCount": 0,
+          "datedEvidenceCount": 0,
+          "oldestSourceDate": null,
+          "newestSourceDate": null
+        },
+        "selected": false
+      },
+      {
+        "id": "x-5",
+        "sourceType": "x-conversation",
+        "topic": "Meta Muse Ember 1.1 AI model release",
+        "riskNotes": "AI hype and capability exaggeration risks; potential job-displacement anxiety amplification; data/privacy concerns with new model APIs.",
+        "sourceFacts": {
+          "evidenceCount": 3,
+          "distinctDomainCount": 1,
+          "distinctDomains": [
+            "x.com"
+          ],
+          "permalinkCount": 3,
+          "sectionFrontCount": 0,
+          "datedEvidenceCount": 0,
+          "oldestSourceDate": null,
+          "newestSourceDate": null
+        },
+        "selected": false
+      }
+    ]
+  },
+  "provenance": {
+    "generatedAt": "2026-12-08T22:03:33.275Z",
+    "signalsGeneratedAt": "2026-12-08T22:02:56.179Z",
+    "windowHours": 24,
+    "generator": "grok-4.5"
+  },
+  "commitment": {
+    "algorithm": "sha256",
+    "canonicalization": "memetoro-canonical-json-1",
+    "hash": "0x95481e56a85903958de45bf1b4135fa05d3a1dc06c81c4b891283b307c748008"
+  }
+}
