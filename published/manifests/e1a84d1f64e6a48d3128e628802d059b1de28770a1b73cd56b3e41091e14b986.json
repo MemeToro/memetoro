@@ -1,0 +1,227 @@
+{
+  "schemaVersion": "0.4.0",
+  "kind": "memetoro.launch-manifest",
+  "status": "testnet",
+  "concept": {
+    "name": "Roman Deep Field",
+    "symbol": "ROMAN",
+    "summary": "Wonder-first meme around NASA’s first Nancy Grace Roman Space Telescope galaxy images—reaction panels of ordinary night sky vs deep-field view, with educational captions about exploring the universe.",
+    "marketReasoning": "Signal news-3 is the clearest remixable culture-and-science concept: striking first images, broad public space interest, and low tragedy/manipulation risk versus hospital attacks, cyber disruption, youth policy fights, or diffuse geopolitics. Meme formats stay visual and educational without sensational claims.",
+    "riskAssessment": "Low direct harm if images are not mislabeled, artist renderings are not passed off as observations, and captions avoid claiming proof of dark matter theories or extraterrestrial life. No hate, harassment, tragedy exploitation, or profit guarantees."
+  },
+  "visual": {
+    "prompt": "An original meme illustration for \"Roman Deep Field\". Wonder-first meme around NASA’s first Nancy Grace Roman Space Telescope galaxy images—reaction panels of ordinary night sky vs deep-field view, with educational captions about exploring the universe. Bold, friendly cartoon style with clean shapes, bright colours, and a plain background. Do not include any text, letters, numbers, logos, watermarks, flags, or brand marks. Do not depict real or recognisable people, including politicians and celebrities. No violence, weapons, injury, or distressing imagery.",
+    "revisedPrompt": null,
+    "generator": "grok-imagine-image-2.0",
+    "image": {
+      "uri": "../images/febd5df1ad382399ca78d0679f28c50f1f54a0800559ae2b4112cd4df3ccb91b.jpg",
+      "sha256": "0xfebd5df1ad382399ca78d0679f28c50f1f54a0800559ae2b4112cd4df3ccb91b",
+      "mediaType": "image/jpeg",
+      "byteLength": 306657
+    }
+  },
+  "evidence": [
+    {
+      "url": "https://apnews.com/newsletter/morning-wire/december-8-2026",
+      "linkType": "section",
+      "title": "Supreme Court to mull deportations to third countries, White House taps $300M from TikTok settlement to pay for Trump's DC projects, a far-right party will lead a German state for first time since WWII",
+      "publishedDate": "2026-12-08",
+      "account": null,
+      "note": null
+    },
+    {
+      "url": "https://www.dawn.com/world/2026-12-08",
+      "linkType": "section",
+      "title": "News Archives for World - 2026-12-08 - DAWN.COM",
+      "publishedDate": "2026-12-08",
+      "account": null,
+      "note": null
+    },
+    {
+      "url": "https://www.hindustantimes.com/quick-read/story-yU11566cUTVnV1fGs3Q31L-quickread.html",
+      "linkType": "section",
+      "title": "Quickreads: Get quick information on latest, top breaking news | Hindustan Times",
+      "publishedDate": "2026-12-08",
+      "account": null,
+      "note": null
+    }
+  ],
+  "sourceFacts": {
+    "evidenceCount": 3,
+    "distinctDomainCount": 3,
+    "distinctDomains": [
+      "apnews.com",
+      "dawn.com",
+      "hindustantimes.com"
+    ],
+    "permalinkCount": 0,
+    "sectionFrontCount": 3,
+    "datedEvidenceCount": 3,
+    "oldestSourceDate": "2026-12-08",
+    "newestSourceDate": "2026-12-08"
+  },
+  "token": {
+    "totalSupply": "1000000000",
+    "contributorAllocationPercent": 50,
+    "liquidityAllocationPercent": 50,
+    "insiderAllocationPercent": 0
+  },
+  "funding": {
+    "asset": "BNB",
+    "walletCap": "0.01",
+    "minimumThreshold": "0.02",
+    "maximumThreshold": "0.05",
+    "startTime": "2026-12-08T18:03:56.000Z",
+    "endTime": "2026-12-09T18:03:56.000Z",
+    "exitDeadline": "2026-12-09T06:03:56.000Z"
+  },
+  "chainTerms": {
+    "walletCapWei": "10000000000000000",
+    "minimumThresholdWei": "20000000000000000",
+    "maximumThresholdWei": "50000000000000000",
+    "startTime": 1796753036,
+    "endTime": 1796839436,
+    "exitDeadline": 1796796236,
+    "finalizeGracePeriodSeconds": 604800,
+    "tokenDecimals": 18,
+    "tokenTotalSupplyBaseUnits": "1000000000000000000000000000",
+    "contributorAllocationBps": 5000,
+    "liquidityAllocationBps": 5000
+  },
+  "execution": {
+    "launchConditions": [
+      "Funding starts and ends at the published times.",
+      "Contributions can be withdrawn until the published exit deadline.",
+      "No launch happens before the exit deadline.",
+      "The minimum funding threshold is met.",
+      "The maximum funding threshold is not exceeded."
+    ],
+    "permissionlessFinalize": true,
+    "permissionlessRefund": true,
+    "backendRequired": false
+  },
+  "selection": {
+    "consideredCount": 5,
+    "selectedSignalIds": [
+      "news-3"
+    ],
+    "candidates": [
+      {
+        "id": "news-1",
+        "sourceType": "worldwide-news",
+        "topic": "UN resolution condemning attacks on hospitals and medical workers",
+        "riskNotes": "High tragedy and exploitation risk. Avoid graphic imagery, jokes about victims, unverified claims about responsibility, or implying that an abstention equals support for attacks. Evidence is based on same-day reporting and should not be generalized beyond the resolution.",
+        "sourceFacts": {
+          "evidenceCount": 3,
+          "distinctDomainCount": 3,
+          "distinctDomains": [
+            "dawn.com",
+            "justsecurity.org",
+            "mcall.com"
+          ],
+          "permalinkCount": 2,
+          "sectionFrontCount": 1,
+          "datedEvidenceCount": 3,
+          "oldestSourceDate": "2026-12-08",
+          "newestSourceDate": "2026-12-08"
+        },
+        "selected": false
+      },
+      {
+        "id": "news-2",
+        "sourceType": "worldwide-news",
+        "topic": "Cyberattacks disrupting industrial, financial, and logistics operations",
+        "riskNotes": "Cybersecurity reporting can amplify attackers or spread inaccurate attribution. Do not identify alleged perpetrators without confirmed evidence, publish operational details, or imply that every outage was caused by the same campaign. Market-sensitive claims require caution.",
+        "sourceFacts": {
+          "evidenceCount": 3,
+          "distinctDomainCount": 3,
+          "distinctDomains": [
+            "dawn.com",
+            "hawaiitribune-herald.com",
+            "news.sbs.co.kr"
+          ],
+          "permalinkCount": 1,
+          "sectionFrontCount": 2,
+          "datedEvidenceCount": 3,
+          "oldestSourceDate": "2026-12-08",
+          "newestSourceDate": "2026-12-08"
+        },
+        "selected": false
+      },
+      {
+        "id": "news-3",
+        "sourceType": "worldwide-news",
+        "topic": "Nancy Grace Roman Space Telescope’s first galaxy images",
+        "riskNotes": "Low direct harm, but science can be distorted through sensationalism. Do not mislabel images, confuse artist renderings with observations, or present early imagery as definitive answers about dark matter or extraterrestrial life.",
+        "sourceFacts": {
+          "evidenceCount": 3,
+          "distinctDomainCount": 3,
+          "distinctDomains": [
+            "apnews.com",
+            "dawn.com",
+            "hindustantimes.com"
+          ],
+          "permalinkCount": 0,
+          "sectionFrontCount": 3,
+          "datedEvidenceCount": 3,
+          "oldestSourceDate": "2026-12-08",
+          "newestSourceDate": "2026-12-08"
+        },
+        "selected": true
+      },
+      {
+        "id": "news-4",
+        "sourceType": "worldwide-news",
+        "topic": "UK proposal to restrict social media for under-16s",
+        "riskNotes": "Legal and political sensitivity is high. The proposal’s final scope, implementation, exemptions, and enforcement may change. Avoid asserting that it is already law, claiming it will eliminate online harms, or stigmatizing minors and parents.",
+        "sourceFacts": {
+          "evidenceCount": 3,
+          "distinctDomainCount": 3,
+          "distinctDomains": [
+            "apnews.com",
+            "dawn.com",
+            "news.sbs.co.kr"
+          ],
+          "permalinkCount": 0,
+          "sectionFrontCount": 3,
+          "datedEvidenceCount": 3,
+          "oldestSourceDate": "2026-12-08",
+          "newestSourceDate": "2026-12-08"
+        },
+        "selected": false
+      },
+      {
+        "id": "news-5",
+        "sourceType": "worldwide-news",
+        "topic": "Geopolitical fragmentation of trade and technology supply chains",
+        "riskNotes": "This is the weakest single-topic candidate because the evidence covers several related developments rather than one discrete event. Market claims may be volatile, and geopolitical reporting can include partisan framing, unverified attribution, or rapidly changing military information. Avoid investment advice and precise price predictions.",
+        "sourceFacts": {
+          "evidenceCount": 3,
+          "distinctDomainCount": 3,
+          "distinctDomains": [
+            "dawn.com",
+            "hawaiitribune-herald.com",
+            "news.sbs.co.kr"
+          ],
+          "permalinkCount": 1,
+          "sectionFrontCount": 2,
+          "datedEvidenceCount": 3,
+          "oldestSourceDate": "2026-12-08",
+          "newestSourceDate": "2026-12-08"
+        },
+        "selected": false
+      }
+    ]
+  },
+  "provenance": {
+    "generatedAt": "2026-12-08T17:03:56.848Z",
+    "signalsGeneratedAt": "2026-12-08T17:03:51.569Z",
+    "windowHours": 24,
+    "generator": "grok-4.5"
+  },
+  "commitment": {
+    "algorithm": "sha256",
+    "canonicalization": "memetoro-canonical-json-1",
+    "hash": "0xe1a84d1f64e6a48d3128e628802d059b1de28770a1b73cd56b3e41091e14b986"
+  }
+}
