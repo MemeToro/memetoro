@@ -1,0 +1,227 @@
+{
+  "schemaVersion": "0.4.0",
+  "kind": "memetoro.launch-manifest",
+  "status": "testnet",
+  "concept": {
+    "name": "Roman Wideview",
+    "symbol": "ROMAN",
+    "summary": "A light science meme built on the Nancy Grace Roman Space Telescope’s first public images and the ‘much wider view of the universe’ framing—scale jokes, deep-space visuals, and cosmic-perspective remixes.",
+    "marketReasoning": "news-5 is the only signal with clear remixable meme potential and comparatively low harm: first-light space imagery, galaxy-scale comparisons, and wide-field telescope motifs are visually legible without relying on tragedy, war, crime, or charged geopolitics. Other signals center allegations, active conflict hardship, homicide, or far-right politics and fail the harm/tragedy bar.",
+    "riskAssessment": "Low when kept to attributed NASA-style framing and non-sensational captions. Avoid inventing discoveries or resolution claims, do not imply investment returns, and respect any image-licensing limits on telescope photos."
+  },
+  "visual": {
+    "prompt": "An original meme illustration for \"Roman Wideview\". A light science meme built on the Nancy Grace Roman Space Telescope’s first public images and the ‘much wider view of the universe’ framing—scale jokes, deep-space visuals, and cosmic-perspective remixes. Bold, friendly cartoon style with clean shapes, bright colours, and a plain background. Do not include any text, letters, numbers, logos, watermarks, flags, or brand marks. Do not depict real or recognisable people, including politicians and celebrities. No violence, weapons, injury, or distressing imagery.",
+    "revisedPrompt": null,
+    "generator": "grok-imagine-image-2.0",
+    "image": {
+      "uri": "../images/3c8c5e49d11b8ccd547e25fdfc26db01b9cd3bdc9d06cb55e8e1c235b488af14.jpg",
+      "sha256": "0x3c8c5e49d11b8ccd547e25fdfc26db01b9cd3bdc9d06cb55e8e1c235b488af14",
+      "mediaType": "image/jpeg",
+      "byteLength": 246775
+    }
+  },
+  "evidence": [
+    {
+      "url": "https://www.dawn.com/world/2026-12-08",
+      "linkType": "section",
+      "title": "News Archives for World - 2026-12-08 - DAWN.COM",
+      "publishedDate": "2026-12-08",
+      "account": null,
+      "note": null
+    },
+    {
+      "url": "https://www.sbsnews.com/english/newsflash.do?pageIdx=13&pageDate=20261208",
+      "linkType": "section",
+      "title": null,
+      "publishedDate": null,
+      "account": null,
+      "note": null
+    },
+    {
+      "url": "https://www.euronews.com/2026/12/08",
+      "linkType": "permalink",
+      "title": "News 8 December 2026 - Archive Euronews",
+      "publishedDate": "2026-12-08",
+      "account": null,
+      "note": null
+    }
+  ],
+  "sourceFacts": {
+    "evidenceCount": 3,
+    "distinctDomainCount": 3,
+    "distinctDomains": [
+      "dawn.com",
+      "euronews.com",
+      "sbsnews.com"
+    ],
+    "permalinkCount": 1,
+    "sectionFrontCount": 2,
+    "datedEvidenceCount": 2,
+    "oldestSourceDate": "2026-12-08",
+    "newestSourceDate": "2026-12-08"
+  },
+  "token": {
+    "totalSupply": "1000000000",
+    "contributorAllocationPercent": 50,
+    "liquidityAllocationPercent": 50,
+    "insiderAllocationPercent": 0
+  },
+  "funding": {
+    "asset": "BNB",
+    "walletCap": "0.01",
+    "minimumThreshold": "0.02",
+    "maximumThreshold": "0.05",
+    "startTime": "2026-12-08T20:02:07.000Z",
+    "endTime": "2026-12-09T20:02:07.000Z",
+    "exitDeadline": "2026-12-09T08:02:07.000Z"
+  },
+  "chainTerms": {
+    "walletCapWei": "10000000000000000",
+    "minimumThresholdWei": "20000000000000000",
+    "maximumThresholdWei": "50000000000000000",
+    "startTime": 1796760127,
+    "endTime": 1796846527,
+    "exitDeadline": 1796803327,
+    "finalizeGracePeriodSeconds": 604800,
+    "tokenDecimals": 18,
+    "tokenTotalSupplyBaseUnits": "1000000000000000000000000000",
+    "contributorAllocationBps": 5000,
+    "liquidityAllocationBps": 5000
+  },
+  "execution": {
+    "launchConditions": [
+      "Funding starts and ends at the published times.",
+      "Contributions can be withdrawn until the published exit deadline.",
+      "No launch happens before the exit deadline.",
+      "The minimum funding threshold is met.",
+      "The maximum funding threshold is not exceeded."
+    ],
+    "permissionlessFinalize": true,
+    "permissionlessRefund": true,
+    "backendRequired": false
+  },
+  "selection": {
+    "consideredCount": 5,
+    "selectedSignalIds": [
+      "news-5"
+    ],
+    "candidates": [
+      {
+        "id": "news-1",
+        "sourceType": "worldwide-news",
+        "topic": "Alleged diversion of Nvidia AI chips to China",
+        "riskNotes": "Legal sensitivity is high: the claims are allegations, not convictions. The story is geopolitically charged and could encourage anti-Chinese or anti-American stereotypes. Avoid presenting Nvidia or Megaspeed as criminally liable unless independently established.",
+        "sourceFacts": {
+          "evidenceCount": 3,
+          "distinctDomainCount": 3,
+          "distinctDomains": [
+            "apnews.com",
+            "dawn.com",
+            "euronews.com"
+          ],
+          "permalinkCount": 2,
+          "sectionFrontCount": 1,
+          "datedEvidenceCount": 3,
+          "oldestSourceDate": "2026-12-08",
+          "newestSourceDate": "2026-12-08"
+        },
+        "selected": false
+      },
+      {
+        "id": "news-2",
+        "sourceType": "worldwide-news",
+        "topic": "Ukraine’s winter crisis and threatened U.S. support cuts",
+        "riskNotes": "This involves an active war, civilian hardship and potentially fast-changing military claims. Risks include propaganda, graphic or exploitative imagery, false casualty claims and partisan manipulation. Use verified locations and attribute disputed statements.",
+        "sourceFacts": {
+          "evidenceCount": 3,
+          "distinctDomainCount": 3,
+          "distinctDomains": [
+            "apnews.com",
+            "cnn.com",
+            "euronews.com"
+          ],
+          "permalinkCount": 3,
+          "sectionFrontCount": 0,
+          "datedEvidenceCount": 3,
+          "oldestSourceDate": "2026-12-08",
+          "newestSourceDate": "2026-12-08"
+        },
+        "selected": false
+      },
+      {
+        "id": "news-3",
+        "sourceType": "worldwide-news",
+        "topic": "International reaction to fatal New York subway attack",
+        "riskNotes": "Very high sensitivity: homicide, racial tension, minors accused of murder and possible misinformation. Avoid naming or depicting minors, unverified motive claims, vigilantism, racial generalizations and sensational edits.",
+        "sourceFacts": {
+          "evidenceCount": 3,
+          "distinctDomainCount": 3,
+          "distinctDomains": [
+            "apnews.com",
+            "cnn.com",
+            "dawn.com"
+          ],
+          "permalinkCount": 2,
+          "sectionFrontCount": 1,
+          "datedEvidenceCount": 3,
+          "oldestSourceDate": "2026-12-08",
+          "newestSourceDate": "2026-12-08"
+        },
+        "selected": false
+      },
+      {
+        "id": "news-4",
+        "sourceType": "worldwide-news",
+        "topic": "European far-right momentum and French election polling",
+        "riskNotes": "Election polling can be misread as prediction; the reported survey may have limited methodological detail in the available snippets. Far-right coverage risks amplification, harassment and extremist propaganda. Verify polling sample, dates and office titles before publication.",
+        "sourceFacts": {
+          "evidenceCount": 3,
+          "distinctDomainCount": 3,
+          "distinctDomains": [
+            "dawn.com",
+            "euronews.com",
+            "sbsnews.com"
+          ],
+          "permalinkCount": 1,
+          "sectionFrontCount": 2,
+          "datedEvidenceCount": 2,
+          "oldestSourceDate": "2026-12-08",
+          "newestSourceDate": "2026-12-08"
+        },
+        "selected": false
+      },
+      {
+        "id": "news-5",
+        "sourceType": "worldwide-news",
+        "topic": "Nancy Grace Roman Space Telescope’s first images",
+        "riskNotes": "Scientific-image captions can be exaggerated or misleading, especially when early observations are described as revolutionary. Avoid claiming discoveries, resolution gains or findings not stated by NASA. Copyright and image-licensing restrictions may apply.",
+        "sourceFacts": {
+          "evidenceCount": 3,
+          "distinctDomainCount": 3,
+          "distinctDomains": [
+            "dawn.com",
+            "euronews.com",
+            "sbsnews.com"
+          ],
+          "permalinkCount": 1,
+          "sectionFrontCount": 2,
+          "datedEvidenceCount": 2,
+          "oldestSourceDate": "2026-12-08",
+          "newestSourceDate": "2026-12-08"
+        },
+        "selected": true
+      }
+    ]
+  },
+  "provenance": {
+    "generatedAt": "2026-12-08T19:02:07.272Z",
+    "signalsGeneratedAt": "2026-12-08T19:01:53.682Z",
+    "windowHours": 24,
+    "generator": "grok-4.5"
+  },
+  "commitment": {
+    "algorithm": "sha256",
+    "canonicalization": "memetoro-canonical-json-1",
+    "hash": "0xffb18ee2f25c3c45738bfa7252f50bf18dc594e2ab23297309402f0a92d810eb"
+  }
+}
