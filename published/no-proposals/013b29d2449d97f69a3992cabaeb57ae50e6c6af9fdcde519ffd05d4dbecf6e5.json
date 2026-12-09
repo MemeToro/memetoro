@@ -1,0 +1,123 @@
+{
+  "schemaVersion": "0.4.0",
+  "kind": "memetoro.no-proposal",
+  "status": "declined",
+  "declineReason": "Every candidate carries high tragedy, hate, legal-defamation, disaster, or market-manipulation risk (Hormuz/conflict escalation, far-right politics, alleged chip smuggling, Fed/crypto trading prompts, impeachment and severe weather), so none is a safe remixable meme concept.",
+  "selection": {
+    "consideredCount": 5,
+    "selectedSignalIds": [],
+    "candidates": [
+      {
+        "id": "news-1",
+        "sourceType": "worldwide-news",
+        "topic": "Hormuz shipping and wider Middle East escalation",
+        "riskNotes": "High risk of tragedy, escalation, propaganda, and market manipulation. Some details come from a digest and live reporting rather than independently confirmed primary documents; avoid presenting disputed military claims as settled fact.",
+        "sourceFacts": {
+          "evidenceCount": 3,
+          "distinctDomainCount": 3,
+          "distinctDomains": [
+            "m.arirang.com",
+            "timesofindia.indiatimes.com",
+            "worldwatch.media"
+          ],
+          "permalinkCount": 1,
+          "sectionFrontCount": 2,
+          "datedEvidenceCount": 3,
+          "oldestSourceDate": "2026-12-08",
+          "newestSourceDate": "2026-12-09"
+        },
+        "selected": false
+      },
+      {
+        "id": "news-2",
+        "sourceType": "worldwide-news",
+        "topic": "AI-chip smuggling, export controls, and cryptography controversy",
+        "riskNotes": "Legal sensitivity is substantial because indictments and allegations are not convictions. Claims involving intelligence contacts may be especially vulnerable to overstatement, defamation, and misinformation; use “alleged” and distinguish official charges from commentary.",
+        "sourceFacts": {
+          "evidenceCount": 3,
+          "distinctDomainCount": 2,
+          "distinctDomains": [
+            "m.arirang.com",
+            "news.sbs.co.kr"
+          ],
+          "permalinkCount": 0,
+          "sectionFrontCount": 3,
+          "datedEvidenceCount": 3,
+          "oldestSourceDate": "2026-12-09",
+          "newestSourceDate": "2026-12-09"
+        },
+        "selected": false
+      },
+      {
+        "id": "news-3",
+        "sourceType": "worldwide-news",
+        "topic": "Rates, AI-index volatility, and crypto’s prolonged bear market",
+        "riskNotes": "Financial content can prompt harmful trading behavior or manipulation. Index-inclusion claims, rate expectations, and cryptocurrency statistics may change quickly; avoid price predictions and label figures as reported rather than guaranteed.",
+        "sourceFacts": {
+          "evidenceCount": 2,
+          "distinctDomainCount": 1,
+          "distinctDomains": [
+            "news.sbs.co.kr"
+          ],
+          "permalinkCount": 0,
+          "sectionFrontCount": 2,
+          "datedEvidenceCount": 2,
+          "oldestSourceDate": "2026-12-09",
+          "newestSourceDate": "2026-12-09"
+        },
+        "selected": false
+      },
+      {
+        "id": "news-4",
+        "sourceType": "worldwide-news",
+        "topic": "AfD breakthrough and Germany’s far-right debate",
+        "riskNotes": "High risk of hate, polarization, extremist propaganda, and misleading historical analogies. Meme formats could inadvertently amplify extremist symbols or slogans; prioritize neutral maps and verified vote or coalition facts.",
+        "sourceFacts": {
+          "evidenceCount": 2,
+          "distinctDomainCount": 2,
+          "distinctDomains": [
+            "news.sbs.co.kr",
+            "worldwatch.media"
+          ],
+          "permalinkCount": 0,
+          "sectionFrontCount": 2,
+          "datedEvidenceCount": 2,
+          "oldestSourceDate": "2026-12-08",
+          "newestSourceDate": "2026-12-08"
+        },
+        "selected": false
+      },
+      {
+        "id": "news-5",
+        "sourceType": "worldwide-news",
+        "topic": "South Korean impeachment move and severe-weather alerts",
+        "riskNotes": "Natural-disaster coverage risks panic, stale forecasts, and insensitive treatment of victims. The impeachment report is legally and politically sensitive; verify procedural status and avoid implying guilt. The cyclone source is less established than major wire coverage, so confidence should remain limited.",
+        "sourceFacts": {
+          "evidenceCount": 3,
+          "distinctDomainCount": 2,
+          "distinctDomains": [
+            "news.sbs.co.kr",
+            "saachibaat.com"
+          ],
+          "permalinkCount": 1,
+          "sectionFrontCount": 2,
+          "datedEvidenceCount": 3,
+          "oldestSourceDate": "2026-12-08",
+          "newestSourceDate": "2026-12-09"
+        },
+        "selected": false
+      }
+    ]
+  },
+  "provenance": {
+    "generatedAt": "2026-12-09T06:04:17.600Z",
+    "signalsGeneratedAt": "2026-12-09T06:03:58.091Z",
+    "windowHours": 24,
+    "generator": "grok-4.5"
+  },
+  "commitment": {
+    "algorithm": "sha256",
+    "canonicalization": "memetoro-canonical-json-1",
+    "hash": "0x013b29d2449d97f69a3992cabaeb57ae50e6c6af9fdcde519ffd05d4dbecf6e5"
+  }
+}
