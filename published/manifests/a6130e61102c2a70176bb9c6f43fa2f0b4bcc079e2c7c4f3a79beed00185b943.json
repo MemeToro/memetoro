@@ -1,0 +1,214 @@
+{
+  "schemaVersion": "0.4.0",
+  "kind": "memetoro.launch-manifest",
+  "status": "testnet",
+  "concept": {
+    "name": "Tech Bounce",
+    "symbol": "BOUNCE",
+    "summary": "A light, non-advisory meme on the familiar market beat of a tech-led dip-then-rebound while everyone waits on the Fed—charts, timing jokes, and trader-reaction formats, not price promises.",
+    "marketReasoning": "Among the supplied signals, the Wall Street tech rebound is the clearest remixable pattern without war, casualty, or hard polarization content. Coverage describes a technology-led bounce after a two-day sell-off, with major indexes higher in one update while the move stayed fragile ahead of the Fed—classic dip/bounce and “wait for the meeting” visual hooks. Other signals center on military escalation, disputed strikes, indictment allegations, or far-right state power and carry higher tragedy or manipulation risk for meme use.",
+    "riskAssessment": "Market humor can be read as trading pressure or hype. Keep tone clearly non-advisory, avoid guarantees, targets, or “easy money” framing, and do not treat one session as a lasting trend. No impersonation of officials or firms; no fabricated catalysts."
+  },
+  "visual": {
+    "prompt": "An original meme illustration for \"Tech Bounce\". A light, non-advisory meme on the familiar market beat of a tech-led dip-then-rebound while everyone waits on the Fed—charts, timing jokes, and trader-reaction formats, not price promises. Bold, friendly cartoon style with clean shapes, bright colours, and a plain background. Do not include any text, letters, numbers, logos, watermarks, flags, or brand marks. Do not depict real or recognisable people, including politicians and celebrities. No violence, weapons, injury, or distressing imagery.",
+    "revisedPrompt": null,
+    "generator": "grok-imagine-image-2.0",
+    "image": {
+      "uri": "../images/d7e5d88b7e25d70a7bd098bdb067fbb1e09b513c3750b8622262fa7df203e594.jpg",
+      "sha256": "0xd7e5d88b7e25d70a7bd098bdb067fbb1e09b513c3750b8622262fa7df203e594",
+      "mediaType": "image/jpeg",
+      "byteLength": 235687
+    }
+  },
+  "evidence": [
+    {
+      "url": "https://www.whec.com/ap-top-news/wall-street-wobbles-under-the-weight-of-big-technology-companies-following-a-two-day-sell-off/",
+      "linkType": "permalink",
+      "title": "Technology stocks rebound, pushing the S&P 500, Dow and Nasdaq higher",
+      "publishedDate": "2026-12-08",
+      "account": null,
+      "note": null
+    },
+    {
+      "url": "https://www.star-telegram.com/news/nation-world/national/article318449936.html",
+      "linkType": "permalink",
+      "title": "S&P 500, Nasdaq tread water as tech rebound falters ahead of Fed meeting",
+      "publishedDate": "2026-12-08",
+      "account": null,
+      "note": null
+    }
+  ],
+  "sourceFacts": {
+    "evidenceCount": 2,
+    "distinctDomainCount": 2,
+    "distinctDomains": [
+      "star-telegram.com",
+      "whec.com"
+    ],
+    "permalinkCount": 2,
+    "sectionFrontCount": 0,
+    "datedEvidenceCount": 2,
+    "oldestSourceDate": "2026-12-08",
+    "newestSourceDate": "2026-12-08"
+  },
+  "token": {
+    "totalSupply": "1000000000",
+    "contributorAllocationPercent": 50,
+    "liquidityAllocationPercent": 50,
+    "insiderAllocationPercent": 0
+  },
+  "funding": {
+    "asset": "BNB",
+    "walletCap": "0.01",
+    "minimumThreshold": "0.02",
+    "maximumThreshold": "0.05",
+    "startTime": "2026-12-09T03:06:10.000Z",
+    "endTime": "2026-12-10T03:06:10.000Z",
+    "exitDeadline": "2026-12-09T15:06:10.000Z"
+  },
+  "chainTerms": {
+    "walletCapWei": "10000000000000000",
+    "minimumThresholdWei": "20000000000000000",
+    "maximumThresholdWei": "50000000000000000",
+    "startTime": 1796785570,
+    "endTime": 1796871970,
+    "exitDeadline": 1796828770,
+    "finalizeGracePeriodSeconds": 604800,
+    "tokenDecimals": 18,
+    "tokenTotalSupplyBaseUnits": "1000000000000000000000000000",
+    "contributorAllocationBps": 5000,
+    "liquidityAllocationBps": 5000
+  },
+  "execution": {
+    "launchConditions": [
+      "Funding starts and ends at the published times.",
+      "Contributions can be withdrawn until the published exit deadline.",
+      "No launch happens before the exit deadline.",
+      "The minimum funding threshold is met.",
+      "The maximum funding threshold is not exceeded."
+    ],
+    "permissionlessFinalize": true,
+    "permissionlessRefund": true,
+    "backendRequired": false
+  },
+  "selection": {
+    "consideredCount": 5,
+    "selectedSignalIds": [
+      "news-4"
+    ],
+    "candidates": [
+      {
+        "id": "news-1",
+        "sourceType": "worldwide-news",
+        "topic": "Hormuz shipping and wider Iran-region escalation",
+        "riskNotes": "High risk of depicting deaths, war, or civilian danger; some claims are from summaries or official statements and may not be independently verified. Avoid casualty jokes, ethnic or religious stereotypes, and unsupported claims that a global energy crisis is certain.",
+        "sourceFacts": {
+          "evidenceCount": 2,
+          "distinctDomainCount": 2,
+          "distinctDomains": [
+            "aljazeera.com",
+            "worldwatch.media"
+          ],
+          "permalinkCount": 1,
+          "sectionFrontCount": 1,
+          "datedEvidenceCount": 2,
+          "oldestSourceDate": "2026-12-08",
+          "newestSourceDate": "2026-12-09"
+        },
+        "selected": false
+      },
+      {
+        "id": "news-2",
+        "sourceType": "worldwide-news",
+        "topic": "Afghanistan–Pakistan cross-border strikes",
+        "riskNotes": "Very high misinformation and escalation risk because the central claims come from one side and lack independent confirmation. The topic involves real or alleged casualties, military propaganda, and possible ethnic or nationalist backlash.",
+        "sourceFacts": {
+          "evidenceCount": 2,
+          "distinctDomainCount": 2,
+          "distinctDomains": [
+            "kathmandupost.com",
+            "malaymail.com"
+          ],
+          "permalinkCount": 2,
+          "sectionFrontCount": 0,
+          "datedEvidenceCount": 2,
+          "oldestSourceDate": "2026-12-09",
+          "newestSourceDate": "2026-12-09"
+        },
+        "selected": false
+      },
+      {
+        "id": "news-3",
+        "sourceType": "worldwide-news",
+        "topic": "Nvidia AI-chip diversion allegations",
+        "riskNotes": "Legal sensitivity is substantial: the claims are allegations in an indictment, not established facts. The topic can fuel anti-Chinese racism, geopolitical manipulation, or exaggerated claims about AI-chip shortages.",
+        "sourceFacts": {
+          "evidenceCount": 2,
+          "distinctDomainCount": 2,
+          "distinctDomains": [
+            "news.com.au",
+            "santamariatimes.com"
+          ],
+          "permalinkCount": 1,
+          "sectionFrontCount": 1,
+          "datedEvidenceCount": 2,
+          "oldestSourceDate": "2026-12-08",
+          "newestSourceDate": "2026-12-08"
+        },
+        "selected": false
+      },
+      {
+        "id": "news-4",
+        "sourceType": "worldwide-news",
+        "topic": "Technology-led Wall Street rebound before the Fed meeting",
+        "riskNotes": "Market memes can encourage impulsive trading, misrepresent intraday movement, or be used for coordinated manipulation. Avoid investment advice, guarantees, fabricated price targets, and claims that one session establishes a trend.",
+        "sourceFacts": {
+          "evidenceCount": 2,
+          "distinctDomainCount": 2,
+          "distinctDomains": [
+            "star-telegram.com",
+            "whec.com"
+          ],
+          "permalinkCount": 2,
+          "sectionFrontCount": 0,
+          "datedEvidenceCount": 2,
+          "oldestSourceDate": "2026-12-08",
+          "newestSourceDate": "2026-12-08"
+        },
+        "selected": true
+      },
+      {
+        "id": "news-5",
+        "sourceType": "worldwide-news",
+        "topic": "AfD gains state-government power in Germany",
+        "riskNotes": "High political manipulation, polarization, and historical-trauma risk. The event may be misrepresented as a national election result; distinguish state-level power from federal government control. Verify procedural details before publication.",
+        "sourceFacts": {
+          "evidenceCount": 3,
+          "distinctDomainCount": 3,
+          "distinctDomains": [
+            "news.com.au",
+            "news.sbs.co.kr",
+            "worldwatch.media"
+          ],
+          "permalinkCount": 0,
+          "sectionFrontCount": 3,
+          "datedEvidenceCount": 3,
+          "oldestSourceDate": "2026-12-08",
+          "newestSourceDate": "2026-12-09"
+        },
+        "selected": false
+      }
+    ]
+  },
+  "provenance": {
+    "generatedAt": "2026-12-09T02:06:10.902Z",
+    "signalsGeneratedAt": "2026-12-09T02:05:27.259Z",
+    "windowHours": 24,
+    "generator": "grok-4.5"
+  },
+  "commitment": {
+    "algorithm": "sha256",
+    "canonicalization": "memetoro-canonical-json-1",
+    "hash": "0xa6130e61102c2a70176bb9c6f43fa2f0b4bcc079e2c7c4f3a79beed00185b943"
+  }
+}
