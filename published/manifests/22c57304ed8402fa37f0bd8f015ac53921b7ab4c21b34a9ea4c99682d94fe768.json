@@ -1,0 +1,309 @@
+{
+  "schemaVersion": "0.4.0",
+  "kind": "memetoro.launch-manifest",
+  "status": "testnet",
+  "concept": {
+    "name": "Dark Side 1000",
+    "symbol": "DS1000",
+    "summary": "A light cultural meme on The Dark Side of the Moon’s reported first-ever 1,000 weeks on the Billboard 200, riffing on prism/endurance/generational listening jokes without using official art or audio.",
+    "marketReasoning": "news-5 is the clearest low-harm, remixable concept: a simple record-milestone hook with durable visual language (prism, dark-vs-light, longevity gags) that stands apart from conflict, hate, and unverified political claims in the other signals.",
+    "riskAssessment": "Lower tragedy/manipulation risk than war, election, or far-right topics. Main sensitivities are copyright/trademark around album artwork, audio, lyrics, and any implied endorsement—use original or purely referential visuals only; no investment or guaranteed-profit framing."
+  },
+  "visual": {
+    "prompt": "An original meme illustration for \"Dark Side 1000\". A light cultural meme on The Dark Side of the Moon’s reported first-ever 1,000 weeks on the Billboard 200, riffing on prism/endurance/generational listening jokes without using official art or audio. Bold, friendly cartoon style with clean shapes, bright colours, and a plain background. Do not include any text, letters, numbers, logos, watermarks, flags, or brand marks. Do not depict real or recognisable people, including politicians and celebrities. No violence, weapons, injury, or distressing imagery.",
+    "revisedPrompt": null,
+    "generator": "grok-imagine-image-2.0",
+    "image": {
+      "uri": "../images/32046b94722ce1b9439dab1fa1752fe983a4ee456770059185ad5617c70fb0eb.jpg",
+      "sha256": "0x32046b94722ce1b9439dab1fa1752fe983a4ee456770059185ad5617c70fb0eb",
+      "mediaType": "image/jpeg",
+      "byteLength": 159035
+    }
+  },
+  "evidence": [
+    {
+      "url": "https://f.aa.com.tr/en/world/morning-briefing-dec-9-2026/4152609",
+      "linkType": "permalink",
+      "title": "Morning Briefing: Dec. 9, 2026",
+      "publishedDate": "2026-12-09",
+      "account": null,
+      "note": null
+    },
+    {
+      "url": "https://news.sbs.co.kr/english/newsSection.do?pageIdx=7&sectionType=07&pageDate=20261209",
+      "linkType": "section",
+      "title": "World | SBS NEWS",
+      "publishedDate": "2026-12-09",
+      "account": null,
+      "note": null
+    }
+  ],
+  "sourceFacts": {
+    "evidenceCount": 2,
+    "distinctDomainCount": 2,
+    "distinctDomains": [
+      "f.aa.com.tr",
+      "news.sbs.co.kr"
+    ],
+    "permalinkCount": 1,
+    "sectionFrontCount": 1,
+    "datedEvidenceCount": 2,
+    "oldestSourceDate": "2026-12-09",
+    "newestSourceDate": "2026-12-09"
+  },
+  "token": {
+    "totalSupply": "1000000000",
+    "contributorAllocationPercent": 50,
+    "liquidityAllocationPercent": 50,
+    "insiderAllocationPercent": 0
+  },
+  "funding": {
+    "asset": "BNB",
+    "walletCap": "0.01",
+    "minimumThreshold": "0.02",
+    "maximumThreshold": "0.05",
+    "startTime": "2026-12-09T09:05:02.000Z",
+    "endTime": "2026-12-10T09:05:02.000Z",
+    "exitDeadline": "2026-12-09T21:05:02.000Z"
+  },
+  "chainTerms": {
+    "walletCapWei": "10000000000000000",
+    "minimumThresholdWei": "20000000000000000",
+    "maximumThresholdWei": "50000000000000000",
+    "startTime": 1796807102,
+    "endTime": 1796893502,
+    "exitDeadline": 1796850302,
+    "finalizeGracePeriodSeconds": 604800,
+    "tokenDecimals": 18,
+    "tokenTotalSupplyBaseUnits": "1000000000000000000000000000",
+    "contributorAllocationBps": 5000,
+    "liquidityAllocationBps": 5000
+  },
+  "execution": {
+    "launchConditions": [
+      "Funding starts and ends at the published times.",
+      "Contributions can be withdrawn until the published exit deadline.",
+      "No launch happens before the exit deadline.",
+      "The minimum funding threshold is met.",
+      "The maximum funding threshold is not exceeded."
+    ],
+    "permissionlessFinalize": true,
+    "permissionlessRefund": true,
+    "backendRequired": false
+  },
+  "selection": {
+    "consideredCount": 10,
+    "selectedSignalIds": [
+      "news-5"
+    ],
+    "candidates": [
+      {
+        "id": "news-1",
+        "sourceType": "worldwide-news",
+        "topic": "Riyadh Kingdom Tower strike",
+        "riskNotes": "Very high tragedy and conflict sensitivity. Casualty figures and attribution may change; avoid graphic imagery, dehumanization, sectarian framing, or presenting allegations as independently verified fact. Manipulated attack footage and recycled skyline videos are likely risks.",
+        "sourceFacts": {
+          "evidenceCount": 3,
+          "distinctDomainCount": 3,
+          "distinctDomains": [
+            "bloomberg.com",
+            "news4jax.com",
+            "wsls.com"
+          ],
+          "permalinkCount": 3,
+          "sectionFrontCount": 0,
+          "datedEvidenceCount": 3,
+          "oldestSourceDate": "2026-12-09",
+          "newestSourceDate": "2026-12-09"
+        },
+        "selected": false
+      },
+      {
+        "id": "news-2",
+        "sourceType": "worldwide-news",
+        "topic": "Afghanistan–Pakistan cross-border strikes",
+        "riskNotes": "Extremely high geopolitical and misinformation risk because the available reporting relies substantially on official claims, preliminary figures, and competing narratives. Avoid casualty-count memes, nationalist stereotypes, ethnic or religious hostility, and unverified battlefield videos.",
+        "sourceFacts": {
+          "evidenceCount": 2,
+          "distinctDomainCount": 2,
+          "distinctDomains": [
+            "bloomberg.com",
+            "timesofindia.indiatimes.com"
+          ],
+          "permalinkCount": 2,
+          "sectionFrontCount": 0,
+          "datedEvidenceCount": 2,
+          "oldestSourceDate": "2026-12-08",
+          "newestSourceDate": "2026-12-09"
+        },
+        "selected": false
+      },
+      {
+        "id": "news-3",
+        "sourceType": "worldwide-news",
+        "topic": "AfD’s first German state premiership",
+        "riskNotes": "High political-manipulation and hate-speech risk. Avoid amplifying extremist slogans, targeting migrants or minorities, or reducing a complex electorate to stereotypes. The ban discussion and political claims require careful attribution.",
+        "sourceFacts": {
+          "evidenceCount": 3,
+          "distinctDomainCount": 2,
+          "distinctDomains": [
+            "f.aa.com.tr",
+            "news.sbs.co.kr"
+          ],
+          "permalinkCount": 1,
+          "sectionFrontCount": 2,
+          "datedEvidenceCount": 3,
+          "oldestSourceDate": "2026-12-09",
+          "newestSourceDate": "2026-12-09"
+        },
+        "selected": false
+      },
+      {
+        "id": "news-4",
+        "sourceType": "worldwide-news",
+        "topic": "AI’s widening trade and index-market footprint",
+        "riskNotes": "Market-moving claims can cause financial harm if simplified or presented as investment advice. Verify company, index, and deficit details before publication; avoid fabricated price charts, insider-style claims, or accusations of manipulation.",
+        "sourceFacts": {
+          "evidenceCount": 3,
+          "distinctDomainCount": 2,
+          "distinctDomains": [
+            "f.aa.com.tr",
+            "news.sbs.co.kr"
+          ],
+          "permalinkCount": 1,
+          "sectionFrontCount": 2,
+          "datedEvidenceCount": 3,
+          "oldestSourceDate": "2026-12-09",
+          "newestSourceDate": "2026-12-09"
+        },
+        "selected": false
+      },
+      {
+        "id": "news-5",
+        "sourceType": "worldwide-news",
+        "topic": "The Dark Side of the Moon reaches 1,000 Billboard 200 weeks",
+        "riskNotes": "Lower safety risk than the conflict topics, but copyrighted artwork, trademarks, and music-related assets remain legally sensitive. Avoid implying endorsement or using unauthorized audio, lyrics, or cover reproductions.",
+        "sourceFacts": {
+          "evidenceCount": 2,
+          "distinctDomainCount": 2,
+          "distinctDomains": [
+            "f.aa.com.tr",
+            "news.sbs.co.kr"
+          ],
+          "permalinkCount": 1,
+          "sectionFrontCount": 1,
+          "datedEvidenceCount": 2,
+          "oldestSourceDate": "2026-12-09",
+          "newestSourceDate": "2026-12-09"
+        },
+        "selected": true
+      },
+      {
+        "id": "x-1",
+        "sourceType": "x-conversation",
+        "topic": "Ongoing discussions around recent political developments and elections",
+        "riskNotes": "High risk of misinformation on vote tallies, targeted manipulation via coordinated accounts, and sensitivity around polarized partisan claims that could escalate harassment.",
+        "sourceFacts": {
+          "evidenceCount": 2,
+          "distinctDomainCount": 1,
+          "distinctDomains": [
+            "x.com"
+          ],
+          "permalinkCount": 0,
+          "sectionFrontCount": 2,
+          "datedEvidenceCount": 0,
+          "oldestSourceDate": null,
+          "newestSourceDate": null
+        },
+        "selected": false
+      },
+      {
+        "id": "x-2",
+        "sourceType": "x-conversation",
+        "topic": "Viral tech product launch reactions",
+        "riskNotes": "Potential for hype-driven scams or fake giveaway links; mild misinformation on specs; low sensitivity overall.",
+        "sourceFacts": {
+          "evidenceCount": 1,
+          "distinctDomainCount": 1,
+          "distinctDomains": [
+            "x.com"
+          ],
+          "permalinkCount": 0,
+          "sectionFrontCount": 1,
+          "datedEvidenceCount": 0,
+          "oldestSourceDate": null,
+          "newestSourceDate": null
+        },
+        "selected": false
+      },
+      {
+        "id": "x-3",
+        "sourceType": "x-conversation",
+        "topic": "Sports championship highlights",
+        "riskNotes": "Low manipulation risk but possible spoilers and heated fan rivalries leading to toxicity.",
+        "sourceFacts": {
+          "evidenceCount": 1,
+          "distinctDomainCount": 1,
+          "distinctDomains": [
+            "x.com"
+          ],
+          "permalinkCount": 0,
+          "sectionFrontCount": 1,
+          "datedEvidenceCount": 0,
+          "oldestSourceDate": null,
+          "newestSourceDate": null
+        },
+        "selected": false
+      },
+      {
+        "id": "x-4",
+        "sourceType": "x-conversation",
+        "topic": "Celebrity relationship rumors",
+        "riskNotes": "Privacy invasion and doxxing sensitivity; high misinformation as unverified claims spread fast.",
+        "sourceFacts": {
+          "evidenceCount": 1,
+          "distinctDomainCount": 1,
+          "distinctDomains": [
+            "x.com"
+          ],
+          "permalinkCount": 0,
+          "sectionFrontCount": 1,
+          "datedEvidenceCount": 0,
+          "oldestSourceDate": null,
+          "newestSourceDate": null
+        },
+        "selected": false
+      },
+      {
+        "id": "x-5",
+        "sourceType": "x-conversation",
+        "topic": "Weather event coverage",
+        "riskNotes": "Critical safety info mixed with exaggeration; risk of panic-inducing false reports.",
+        "sourceFacts": {
+          "evidenceCount": 1,
+          "distinctDomainCount": 1,
+          "distinctDomains": [
+            "x.com"
+          ],
+          "permalinkCount": 0,
+          "sectionFrontCount": 1,
+          "datedEvidenceCount": 0,
+          "oldestSourceDate": null,
+          "newestSourceDate": null
+        },
+        "selected": false
+      }
+    ]
+  },
+  "provenance": {
+    "generatedAt": "2026-12-09T08:05:02.333Z",
+    "signalsGeneratedAt": "2026-12-09T08:04:27.081Z",
+    "windowHours": 24,
+    "generator": "grok-4.5"
+  },
+  "commitment": {
+    "algorithm": "sha256",
+    "canonicalization": "memetoro-canonical-json-1",
+    "hash": "0x22c57304ed8402fa37f0bd8f015ac53921b7ab4c21b34a9ea4c99682d94fe768"
+  }
+}
