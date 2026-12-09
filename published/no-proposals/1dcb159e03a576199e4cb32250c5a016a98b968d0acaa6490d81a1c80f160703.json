@@ -1,0 +1,128 @@
+{
+  "schemaVersion": "0.4.0",
+  "kind": "memetoro.no-proposal",
+  "status": "declined",
+  "declineReason": "Every candidate carries high harm, tragedy, manipulation, or misinformation risk (active war/escalation and civilian harm; extremist politics; nuclear proliferation sensitivity; unverified AI/security and market claims; financial-suspension and breach rumors) and lacks a clear, safe, remixable meme concept that avoids those pitfalls.",
+  "selection": {
+    "consideredCount": 5,
+    "selectedSignalIds": [],
+    "candidates": [
+      {
+        "id": "news-1",
+        "sourceType": "worldwide-news",
+        "topic": "Hormuz shipping crisis and regional escalation",
+        "riskNotes": "Very high sensitivity: deaths, war, civilian harm, and possible escalation. Several details come from live updates or a digest and may require confirmation. Avoid graphic imagery, triumphal framing, unverified casualty claims, and ethnic or religious generalizations.",
+        "sourceFacts": {
+          "evidenceCount": 3,
+          "distinctDomainCount": 3,
+          "distinctDomains": [
+            "aljazeera.com",
+            "timesofindia.indiatimes.com",
+            "worldwatch.media"
+          ],
+          "permalinkCount": 2,
+          "sectionFrontCount": 1,
+          "datedEvidenceCount": 3,
+          "oldestSourceDate": "2026-12-08",
+          "newestSourceDate": "2026-12-09"
+        },
+        "selected": false
+      },
+      {
+        "id": "news-2",
+        "sourceType": "worldwide-news",
+        "topic": "AfD breakthrough in German state politics",
+        "riskNotes": "High risk of extremist propaganda, hate, harassment, and misleading historical analogies. Do not normalize Nazi comparisons, misstate the legal status of the party, or present a single state result as proof of a continent-wide outcome.",
+        "sourceFacts": {
+          "evidenceCount": 3,
+          "distinctDomainCount": 3,
+          "distinctDomains": [
+            "ariverofnews.com",
+            "news.com.au",
+            "sbs.com.au"
+          ],
+          "permalinkCount": 1,
+          "sectionFrontCount": 2,
+          "datedEvidenceCount": 2,
+          "oldestSourceDate": "2026-12-08",
+          "newestSourceDate": "2026-12-09"
+        },
+        "selected": false
+      },
+      {
+        "id": "news-3",
+        "sourceType": "worldwide-news",
+        "topic": "U.S.–Saudi nuclear agreement survives Senate challenge",
+        "riskNotes": "Legal and geopolitical sensitivity is substantial. The agreement’s exact terms, safeguards, and implementation status should not be inferred from headlines. Avoid nuclear-threat jokes, misinformation about weapons capability, or partisan claims that collapse a complex agreement into a slogan.",
+        "sourceFacts": {
+          "evidenceCount": 3,
+          "distinctDomainCount": 3,
+          "distinctDomains": [
+            "apnews.com",
+            "spectrumlocalnews.com",
+            "urgent.news"
+          ],
+          "permalinkCount": 3,
+          "sectionFrontCount": 0,
+          "datedEvidenceCount": 3,
+          "oldestSourceDate": "2026-12-09",
+          "newestSourceDate": "2026-12-09"
+        },
+        "selected": false
+      },
+      {
+        "id": "news-4",
+        "sourceType": "worldwide-news",
+        "topic": "AI security claims and chip-control fallout",
+        "riskNotes": "Evidence is mixed and developing; distinguish an official denial from independently verified facts. Risks include misinformation, market manipulation, national-security speculation, and inaccurate claims about cryptography or AI capabilities. Avoid naming alleged individuals or companies beyond what credible reporting establishes.",
+        "sourceFacts": {
+          "evidenceCount": 3,
+          "distinctDomainCount": 3,
+          "distinctDomains": [
+            "ariverofnews.com",
+            "news.com.au",
+            "sbs.com.au"
+          ],
+          "permalinkCount": 1,
+          "sectionFrontCount": 2,
+          "datedEvidenceCount": 2,
+          "oldestSourceDate": "2026-12-08",
+          "newestSourceDate": "2026-12-09"
+        },
+        "selected": false
+      },
+      {
+        "id": "news-5",
+        "sourceType": "worldwide-news",
+        "topic": "Philippine property-bond suspension and banking-security rumors",
+        "riskNotes": "High risk of financial misinformation and market manipulation. A trading suspension is not proof of default, and social-media breach claims were reportedly unsubstantiated at the time. Avoid investment advice, fabricated loss figures, or naming a company as insolvent without confirmed evidence.",
+        "sourceFacts": {
+          "evidenceCount": 3,
+          "distinctDomainCount": 3,
+          "distinctDomains": [
+            "bloomberg.com",
+            "sbs.com.au",
+            "timesofindia.indiatimes.com"
+          ],
+          "permalinkCount": 2,
+          "sectionFrontCount": 1,
+          "datedEvidenceCount": 2,
+          "oldestSourceDate": "2026-12-08",
+          "newestSourceDate": "2026-12-09"
+        },
+        "selected": false
+      }
+    ]
+  },
+  "provenance": {
+    "generatedAt": "2026-12-09T04:01:40.695Z",
+    "signalsGeneratedAt": "2026-12-09T04:01:39.217Z",
+    "windowHours": 24,
+    "generator": "grok-4.5"
+  },
+  "commitment": {
+    "algorithm": "sha256",
+    "canonicalization": "memetoro-canonical-json-1",
+    "hash": "0x1dcb159e03a576199e4cb32250c5a016a98b968d0acaa6490d81a1c80f160703"
+  }
+}
