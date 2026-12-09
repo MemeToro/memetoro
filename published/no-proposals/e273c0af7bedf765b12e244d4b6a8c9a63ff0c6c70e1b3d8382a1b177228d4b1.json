@@ -1,0 +1,124 @@
+{
+  "schemaVersion": "0.4.0",
+  "kind": "memetoro.no-proposal",
+  "status": "declined",
+  "declineReason": "Every candidate is anchored in active conflict, casualties, far-right political upheaval, criminal allegations, or ongoing cyberattacks; each carries high tragedy, hate, misinformation, or manipulation risk and lacks a safe, remixable meme core.",
+  "selection": {
+    "consideredCount": 5,
+    "selectedSignalIds": [],
+    "candidates": [
+      {
+        "id": "news-1",
+        "sourceType": "worldwide-news",
+        "topic": "Hormuz shipping and energy-security escalation",
+        "riskNotes": "Very high sensitivity: possible deaths, war escalation, market manipulation, and misinformation risk. The World Watch page is an AI-summarized digest rather than a primary source, and the search results do not provide broad confirmation from major wire services for every maritime claim. Avoid presenting allegations as established fact.",
+        "sourceFacts": {
+          "evidenceCount": 2,
+          "distinctDomainCount": 2,
+          "distinctDomains": [
+            "news.com.au",
+            "worldwatch.media"
+          ],
+          "permalinkCount": 0,
+          "sectionFrontCount": 2,
+          "datedEvidenceCount": 2,
+          "oldestSourceDate": "2026-12-08",
+          "newestSourceDate": "2026-12-08"
+        },
+        "selected": false
+      },
+      {
+        "id": "news-2",
+        "sourceType": "worldwide-news",
+        "topic": "AfD breakthrough in German state government",
+        "riskNotes": "High legal, political, and social sensitivity. Do not equate voters with extremists or imply national conclusions from one state result. Claims about historical firsts and governing arrangements should be independently verified before publication.",
+        "sourceFacts": {
+          "evidenceCount": 2,
+          "distinctDomainCount": 2,
+          "distinctDomains": [
+            "news.com.au",
+            "straitstimes.com"
+          ],
+          "permalinkCount": 1,
+          "sectionFrontCount": 1,
+          "datedEvidenceCount": 2,
+          "oldestSourceDate": "2026-12-08",
+          "newestSourceDate": "2026-12-08"
+        },
+        "selected": false
+      },
+      {
+        "id": "news-3",
+        "sourceType": "worldwide-news",
+        "topic": "Nvidia chips, export controls, and US-China technology tension",
+        "riskNotes": "Legal and geopolitical sensitivity is high. The charges are allegations, not convictions; technical details and attribution require careful sourcing. Memes could amplify xenophobia, sanctions evasion narratives, or market-moving speculation.",
+        "sourceFacts": {
+          "evidenceCount": 2,
+          "distinctDomainCount": 2,
+          "distinctDomains": [
+            "news.com.au",
+            "straitstimes.com"
+          ],
+          "permalinkCount": 1,
+          "sectionFrontCount": 1,
+          "datedEvidenceCount": 2,
+          "oldestSourceDate": "2026-12-08",
+          "newestSourceDate": "2026-12-08"
+        },
+        "selected": false
+      },
+      {
+        "id": "news-4",
+        "sourceType": "worldwide-news",
+        "topic": "Afghanistan-Pakistan cross-border escalation",
+        "riskNotes": "Extremely high risk of misinformation, propaganda, civilian harm, and escalation. The casualty claim is explicitly unverified, and one source is a relatively obscure outlet. Avoid casualty-count memes, triumphalism, ethnic or religious hate, and real-time tactical speculation.",
+        "sourceFacts": {
+          "evidenceCount": 3,
+          "distinctDomainCount": 3,
+          "distinctDomains": [
+            "boldnewstoday.com",
+            "thestar.com.my",
+            "timesofindia.indiatimes.com"
+          ],
+          "permalinkCount": 3,
+          "sectionFrontCount": 0,
+          "datedEvidenceCount": 3,
+          "oldestSourceDate": "2026-12-08",
+          "newestSourceDate": "2026-12-08"
+        },
+        "selected": false
+      },
+      {
+        "id": "news-5",
+        "sourceType": "worldwide-news",
+        "topic": "Australian corporate cyberattack cluster",
+        "riskNotes": "Cybersecurity claims can be incomplete or wrong while investigations continue. Risks include privacy violations, panic, reputational harm, phishing, and copycat attacks. Do not publish alleged breach data or identify victims without confirmation.",
+        "sourceFacts": {
+          "evidenceCount": 2,
+          "distinctDomainCount": 2,
+          "distinctDomains": [
+            "sbs.com.au",
+            "timesofindia.indiatimes.com"
+          ],
+          "permalinkCount": 1,
+          "sectionFrontCount": 1,
+          "datedEvidenceCount": 2,
+          "oldestSourceDate": "2026-12-08",
+          "newestSourceDate": "2026-12-08"
+        },
+        "selected": false
+      }
+    ]
+  },
+  "provenance": {
+    "generatedAt": "2026-12-09T00:03:17.604Z",
+    "signalsGeneratedAt": "2026-12-09T00:03:08.460Z",
+    "windowHours": 24,
+    "generator": "grok-4.5"
+  },
+  "commitment": {
+    "algorithm": "sha256",
+    "canonicalization": "memetoro-canonical-json-1",
+    "hash": "0xe273c0af7bedf765b12e244d4b6a8c9a63ff0c6c70e1b3d8382a1b177228d4b1"
+  }
+}
