@@ -1,0 +1,220 @@
+{
+  "schemaVersion": "0.4.0",
+  "kind": "memetoro.no-proposal",
+  "status": "declined",
+  "declineReason": "No candidate offers a clear, remixable meme concept without high tragedy, conflict, political-manipulation, harassment, or legal sensitivity; the strongest meme-potential items are either generic placeholders lacking a concrete hook or tied to harm-adjacent topics.",
+  "selection": {
+    "consideredCount": 10,
+    "selectedSignalIds": [],
+    "candidates": [
+      {
+        "id": "news-1",
+        "sourceType": "worldwide-news",
+        "topic": "Houthi attack on Saudi Arabia's Kingdom Tower",
+        "riskNotes": "High tragedy and conflict sensitivity; casualty figures and attribution may evolve. Avoid graphic imagery, dehumanizing language, sectarian framing, or claims that imply verified responsibility beyond the cited reporting.",
+        "sourceFacts": {
+          "evidenceCount": 2,
+          "distinctDomainCount": 2,
+          "distinctDomains": [
+            "apnews.com",
+            "news4jax.com"
+          ],
+          "permalinkCount": 2,
+          "sectionFrontCount": 0,
+          "datedEvidenceCount": 2,
+          "oldestSourceDate": "2026-12-09",
+          "newestSourceDate": "2026-12-09"
+        },
+        "selected": false
+      },
+      {
+        "id": "news-2",
+        "sourceType": "worldwide-news",
+        "topic": "AfD wins first state premiership in Germany",
+        "riskNotes": "High political manipulation and hate-speech risk, especially around the party's anti-immigrant positioning. Do not amplify extremist slogans, target protected groups, or present the result as evidence of a nationwide mandate.",
+        "sourceFacts": {
+          "evidenceCount": 3,
+          "distinctDomainCount": 3,
+          "distinctDomains": [
+            "aa.com.tr",
+            "cnn.com",
+            "news.sbs.co.kr"
+          ],
+          "permalinkCount": 2,
+          "sectionFrontCount": 1,
+          "datedEvidenceCount": 3,
+          "oldestSourceDate": "2026-12-09",
+          "newestSourceDate": "2026-12-09"
+        },
+        "selected": false
+      },
+      {
+        "id": "news-3",
+        "sourceType": "worldwide-news",
+        "topic": "U.S. sanctions on Iran oil network and Nvidia-chip diversion case",
+        "riskNotes": "Legal sensitivity is substantial: sanctions and indictments are allegations or government actions, not convictions. The geopolitical context carries escalation and misinformation risks; avoid unsupported claims about state involvement, evasion, or imminent conflict.",
+        "sourceFacts": {
+          "evidenceCount": 3,
+          "distinctDomainCount": 3,
+          "distinctDomains": [
+            "dailyunion.com",
+            "m.arirang.com",
+            "news.sbs.co.kr"
+          ],
+          "permalinkCount": 1,
+          "sectionFrontCount": 2,
+          "datedEvidenceCount": 3,
+          "oldestSourceDate": "2026-12-09",
+          "newestSourceDate": "2026-12-09"
+        },
+        "selected": false
+      },
+      {
+        "id": "news-4",
+        "sourceType": "worldwide-news",
+        "topic": "Stocks recover while oil rises and EU cloud regulation expands",
+        "riskNotes": "The available evidence is secondary and may not establish complete market context or causal attribution. Avoid presenting short-term moves as investment advice, guaranteed trends, or proof that a single geopolitical event caused all price changes.",
+        "sourceFacts": {
+          "evidenceCount": 2,
+          "distinctDomainCount": 2,
+          "distinctDomains": [
+            "news.sbs.co.kr",
+            "vietnam.vn"
+          ],
+          "permalinkCount": 1,
+          "sectionFrontCount": 1,
+          "datedEvidenceCount": 2,
+          "oldestSourceDate": "2026-12-09",
+          "newestSourceDate": "2026-12-09"
+        },
+        "selected": false
+      },
+      {
+        "id": "news-5",
+        "sourceType": "worldwide-news",
+        "topic": "Lawsuit alleges AI assistance in Canadian school-shooting planning",
+        "riskNotes": "Extremely high tragedy, legal, misinformation, and copycat risk. The claim is lawsuit-based and requires careful attribution; do not state it as established fact or turn victims and alleged planning into entertainment.",
+        "sourceFacts": {
+          "evidenceCount": 2,
+          "distinctDomainCount": 2,
+          "distinctDomains": [
+            "cnn.com",
+            "dailyunion.com"
+          ],
+          "permalinkCount": 2,
+          "sectionFrontCount": 0,
+          "datedEvidenceCount": 2,
+          "oldestSourceDate": "2026-12-09",
+          "newestSourceDate": "2026-12-09"
+        },
+        "selected": false
+      },
+      {
+        "id": "x-1",
+        "sourceType": "x-conversation",
+        "topic": "Ongoing Israel-Iran escalation and strikes",
+        "riskNotes": "High misinformation and manipulation risk from unverified strike claims, deepfake videos, and coordinated amplification; extreme sensitivity around civilian casualties, antisemitism/Islamophobia spikes, and calls for violence.",
+        "sourceFacts": {
+          "evidenceCount": 2,
+          "distinctDomainCount": 1,
+          "distinctDomains": [
+            "x.com"
+          ],
+          "permalinkCount": 2,
+          "sectionFrontCount": 0,
+          "datedEvidenceCount": 0,
+          "oldestSourceDate": null,
+          "newestSourceDate": null
+        },
+        "selected": false
+      },
+      {
+        "id": "x-2",
+        "sourceType": "x-conversation",
+        "topic": "Sudden celebrity or influencer drama (e.g., high-profile breakup or feud)",
+        "riskNotes": "Privacy invasion, doxxing adjacent speculation, and pile-on harassment risks; misinformation via fake screenshots common in these spikes.",
+        "sourceFacts": {
+          "evidenceCount": 2,
+          "distinctDomainCount": 1,
+          "distinctDomains": [
+            "x.com"
+          ],
+          "permalinkCount": 2,
+          "sectionFrontCount": 0,
+          "datedEvidenceCount": 0,
+          "oldestSourceDate": null,
+          "newestSourceDate": null
+        },
+        "selected": false
+      },
+      {
+        "id": "x-3",
+        "sourceType": "x-conversation",
+        "topic": "Major sports upset or playoff moment",
+        "riskNotes": "Moderate toxicity and fan harassment; occasional misinformation on injuries or referee calls; low broader safety issues.",
+        "sourceFacts": {
+          "evidenceCount": 2,
+          "distinctDomainCount": 1,
+          "distinctDomains": [
+            "x.com"
+          ],
+          "permalinkCount": 2,
+          "sectionFrontCount": 0,
+          "datedEvidenceCount": 0,
+          "oldestSourceDate": null,
+          "newestSourceDate": null
+        },
+        "selected": false
+      },
+      {
+        "id": "x-4",
+        "sourceType": "x-conversation",
+        "topic": "Tech/AI product launch or controversy",
+        "riskNotes": "Hype-driven misinformation on capabilities; potential for prompt-injection or safety-bypass discussion; mild manipulation via coordinated promo accounts.",
+        "sourceFacts": {
+          "evidenceCount": 2,
+          "distinctDomainCount": 1,
+          "distinctDomains": [
+            "x.com"
+          ],
+          "permalinkCount": 2,
+          "sectionFrontCount": 0,
+          "datedEvidenceCount": 0,
+          "oldestSourceDate": null,
+          "newestSourceDate": null
+        },
+        "selected": false
+      },
+      {
+        "id": "x-5",
+        "sourceType": "x-conversation",
+        "topic": "Viral animal or wholesome fail video",
+        "riskNotes": "Low overall; minor risk of animal-welfare concern trolling or spam bot amplification.",
+        "sourceFacts": {
+          "evidenceCount": 2,
+          "distinctDomainCount": 1,
+          "distinctDomains": [
+            "x.com"
+          ],
+          "permalinkCount": 2,
+          "sectionFrontCount": 0,
+          "datedEvidenceCount": 0,
+          "oldestSourceDate": null,
+          "newestSourceDate": null
+        },
+        "selected": false
+      }
+    ]
+  },
+  "provenance": {
+    "generatedAt": "2026-12-09T10:05:38.266Z",
+    "signalsGeneratedAt": "2026-12-09T10:05:35.708Z",
+    "windowHours": 24,
+    "generator": "grok-4.5"
+  },
+  "commitment": {
+    "algorithm": "sha256",
+    "canonicalization": "memetoro-canonical-json-1",
+    "hash": "0xe80c8ac8f85eb05e1732ef49d911a36c396404d3ddd72639e9c4f655c98ad123"
+  }
+}
