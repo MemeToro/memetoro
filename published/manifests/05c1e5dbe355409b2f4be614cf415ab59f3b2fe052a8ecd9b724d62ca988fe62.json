@@ -1,0 +1,319 @@
+{
+  "schemaVersion": "0.4.0",
+  "kind": "memetoro.launch-manifest",
+  "status": "testnet",
+  "concept": {
+    "name": "Comet Debut",
+    "symbol": "COMET",
+    "summary": "Celebratory remixable concept around a VTuber idol’s major-debut single hitting iTunes Japan #1 and an imminent MV premiere, using comet glow-up, chart-flex, and jacket-art motifs.",
+    "marketReasoning": "Signal x-2 shows official studio and artist posts on the debut track reaching #1 plus MV premiere timing, plus illustrator jacket-art shares, producing rapid fan art, edits, and engagement that map cleanly to comet/idol glow-up and chart-flex meme formats without relying on tragedy or conflict.",
+    "riskAssessment": "Low broader harm; entertainment/fan-hype context only. Stay with generic comet-chart and debut-arc visuals; do not impersonate the artist, claim official affiliation, leak MV spoilers, or add profit guarantees."
+  },
+  "visual": {
+    "prompt": "An original meme illustration for \"Comet Debut\". Celebratory remixable concept around a VTuber idol’s major-debut single hitting iTunes Japan #1 and an imminent MV premiere, using comet glow-up, chart-flex, and jacket-art motifs. Bold, friendly cartoon style with clean shapes, bright colours, and a plain background. Do not include any text, letters, numbers, logos, watermarks, flags, or brand marks. Do not depict real or recognisable people, including politicians and celebrities. No violence, weapons, injury, or distressing imagery.",
+    "revisedPrompt": null,
+    "generator": "grok-imagine-image-2.0",
+    "image": {
+      "uri": "../images/18c8d9b0c0e3696a75f096e45604e3b7c4b806d05d003560ec50e98af91b6625.jpg",
+      "sha256": "0x18c8d9b0c0e3696a75f096e45604e3b7c4b806d05d003560ec50e98af91b6625",
+      "mediaType": "image/jpeg",
+      "byteLength": 407800
+    }
+  },
+  "evidence": [
+    {
+      "url": "https://x.com/ST_STELLAR_info/status/2130617220896354800",
+      "linkType": "permalink",
+      "title": null,
+      "publishedDate": null,
+      "account": "@ST_STELLAR_info",
+      "note": "Studio announces the debut single hit #1 on iTunes daily ranking with thanks to fans."
+    },
+    {
+      "url": "https://x.com/suisei_hosimati/status/2130610195088965813",
+      "linkType": "permalink",
+      "title": null,
+      "publishedDate": null,
+      "account": "@suisei_hosimati",
+      "note": "Artist posts about new music video premiere later tonight for the major debut track."
+    },
+    {
+      "url": "https://x.com/syo5_/status/2130546820304748688",
+      "linkType": "permalink",
+      "title": null,
+      "publishedDate": null,
+      "account": "@syo5_",
+      "note": "Illustrator shares jacket artwork created for the major debut single."
+    }
+  ],
+  "sourceFacts": {
+    "evidenceCount": 3,
+    "distinctDomainCount": 1,
+    "distinctDomains": [
+      "x.com"
+    ],
+    "permalinkCount": 3,
+    "sectionFrontCount": 0,
+    "datedEvidenceCount": 0,
+    "oldestSourceDate": null,
+    "newestSourceDate": null
+  },
+  "token": {
+    "totalSupply": "1000000000",
+    "contributorAllocationPercent": 50,
+    "liquidityAllocationPercent": 50,
+    "insiderAllocationPercent": 0
+  },
+  "funding": {
+    "asset": "BNB",
+    "walletCap": "0.01",
+    "minimumThreshold": "0.02",
+    "maximumThreshold": "0.05",
+    "startTime": "2026-12-09T12:02:07.000Z",
+    "endTime": "2026-12-10T12:02:07.000Z",
+    "exitDeadline": "2026-12-10T00:02:07.000Z"
+  },
+  "chainTerms": {
+    "walletCapWei": "10000000000000000",
+    "minimumThresholdWei": "20000000000000000",
+    "maximumThresholdWei": "50000000000000000",
+    "startTime": 1796817727,
+    "endTime": 1796904127,
+    "exitDeadline": 1796860927,
+    "finalizeGracePeriodSeconds": 604800,
+    "tokenDecimals": 18,
+    "tokenTotalSupplyBaseUnits": "1000000000000000000000000000",
+    "contributorAllocationBps": 5000,
+    "liquidityAllocationBps": 5000
+  },
+  "execution": {
+    "launchConditions": [
+      "Funding starts and ends at the published times.",
+      "Contributions can be withdrawn until the published exit deadline.",
+      "No launch happens before the exit deadline.",
+      "The minimum funding threshold is met.",
+      "The maximum funding threshold is not exceeded."
+    ],
+    "permissionlessFinalize": true,
+    "permissionlessRefund": true,
+    "backendRequired": false
+  },
+  "selection": {
+    "consideredCount": 10,
+    "selectedSignalIds": [
+      "x-2"
+    ],
+    "candidates": [
+      {
+        "id": "news-1",
+        "sourceType": "worldwide-news",
+        "topic": "U.S. sanctions on Iran-linked oil shipping",
+        "riskNotes": "High geopolitical and economic sensitivity. Claims about future contraction and Iran’s export capacity require corroboration from primary U.S. Treasury or Iranian sources. Avoid dehumanizing portrayals of Iranian civilians or treating sanctions as entertainment.",
+        "sourceFacts": {
+          "evidenceCount": 3,
+          "distinctDomainCount": 3,
+          "distinctDomains": [
+            "dailyunion.com",
+            "euronews.com",
+            "m.arirang.com"
+          ],
+          "permalinkCount": 2,
+          "sectionFrontCount": 1,
+          "datedEvidenceCount": 3,
+          "oldestSourceDate": "2026-12-09",
+          "newestSourceDate": "2026-12-09"
+        },
+        "selected": false
+      },
+      {
+        "id": "news-2",
+        "sourceType": "worldwide-news",
+        "topic": "Houthi strike damages Riyadh landmark",
+        "riskNotes": "Extreme tragedy and conflict sensitivity. Images may be disturbing; casualty figures can change. Avoid celebrating attacks, assigning blame beyond sourced reporting, or using ethnic and religious stereotypes. Geolocation and footage authenticity should be independently checked.",
+        "sourceFacts": {
+          "evidenceCount": 3,
+          "distinctDomainCount": 3,
+          "distinctDomains": [
+            "clickorlando.com",
+            "dailyunion.com",
+            "euronews.com"
+          ],
+          "permalinkCount": 3,
+          "sectionFrontCount": 0,
+          "datedEvidenceCount": 3,
+          "oldestSourceDate": "2026-12-09",
+          "newestSourceDate": "2026-12-09"
+        },
+        "selected": false
+      },
+      {
+        "id": "news-3",
+        "sourceType": "worldwide-news",
+        "topic": "North Korean ballistic-missile launches",
+        "riskNotes": "High misinformation and escalation risk. Initial launch counts, trajectories, and intent may be revised. Avoid fabricated missile maps, nationalist taunts, or claims that an attack is imminent without evidence.",
+        "sourceFacts": {
+          "evidenceCount": 2,
+          "distinctDomainCount": 2,
+          "distinctDomains": [
+            "news.sbs.co.kr",
+            "usnews.com"
+          ],
+          "permalinkCount": 1,
+          "sectionFrontCount": 1,
+          "datedEvidenceCount": 2,
+          "oldestSourceDate": "2026-12-09",
+          "newestSourceDate": "2026-12-09"
+        },
+        "selected": false
+      },
+      {
+        "id": "news-4",
+        "sourceType": "worldwide-news",
+        "topic": "Alleged diversion of Nvidia AI chips to China",
+        "riskNotes": "Legal sensitivity is substantial because the chip-diversion account concerns an indictment, not a conviction. Avoid racialized or nationalistic framing, doxxing, and unsupported claims about Nvidia, Singapore, China, or U.S. intelligence agencies.",
+        "sourceFacts": {
+          "evidenceCount": 3,
+          "distinctDomainCount": 3,
+          "distinctDomains": [
+            "dailyunion.com",
+            "news.sbs.co.kr",
+            "vietnam.vn"
+          ],
+          "permalinkCount": 2,
+          "sectionFrontCount": 1,
+          "datedEvidenceCount": 3,
+          "oldestSourceDate": "2026-12-09",
+          "newestSourceDate": "2026-12-09"
+        },
+        "selected": false
+      },
+      {
+        "id": "news-5",
+        "sourceType": "worldwide-news",
+        "topic": "Far-right party takes power in a German state",
+        "riskNotes": "High political and hate-speech risk. Do not amplify extremist propaganda, target minorities, or present the event as proof of a broader electoral outcome without evidence. The reported constitutional and parliamentary details should be checked against German primary sources.",
+        "sourceFacts": {
+          "evidenceCount": 3,
+          "distinctDomainCount": 3,
+          "distinctDomains": [
+            "euronews.com",
+            "news.sbs.co.kr",
+            "vietnam.vn"
+          ],
+          "permalinkCount": 2,
+          "sectionFrontCount": 1,
+          "datedEvidenceCount": 3,
+          "oldestSourceDate": "2026-12-09",
+          "newestSourceDate": "2026-12-09"
+        },
+        "selected": false
+      },
+      {
+        "id": "x-1",
+        "sourceType": "x-conversation",
+        "topic": "Cygames multi-game outage from unauthorized access",
+        "riskNotes": "Misinformation on hack severity or data leaks; potential for phishing scams targeting locked-out players; sensitivity around player account security and prolonged service disruption frustration.",
+        "sourceFacts": {
+          "evidenceCount": 3,
+          "distinctDomainCount": 1,
+          "distinctDomains": [
+            "x.com"
+          ],
+          "permalinkCount": 3,
+          "sectionFrontCount": 0,
+          "datedEvidenceCount": 0,
+          "oldestSourceDate": null,
+          "newestSourceDate": null
+        },
+        "selected": false
+      },
+      {
+        "id": "x-2",
+        "sourceType": "x-conversation",
+        "topic": "Hoshimachi Suisei major debut single",
+        "riskNotes": "Low major risks; minor fan over-excitement or spoiler leaks around MV; standard idol parasocial sensitivity.",
+        "sourceFacts": {
+          "evidenceCount": 3,
+          "distinctDomainCount": 1,
+          "distinctDomains": [
+            "x.com"
+          ],
+          "permalinkCount": 3,
+          "sectionFrontCount": 0,
+          "datedEvidenceCount": 0,
+          "oldestSourceDate": null,
+          "newestSourceDate": null
+        },
+        "selected": true
+      },
+      {
+        "id": "x-3",
+        "sourceType": "x-conversation",
+        "topic": "FNS Kayousai live performances",
+        "riskNotes": "Minimal; light spoilers for live show moments or movie promotion hype; general celebrity privacy sensitivity.",
+        "sourceFacts": {
+          "evidenceCount": 3,
+          "distinctDomainCount": 1,
+          "distinctDomains": [
+            "x.com"
+          ],
+          "permalinkCount": 3,
+          "sectionFrontCount": 0,
+          "datedEvidenceCount": 0,
+          "oldestSourceDate": null,
+          "newestSourceDate": null
+        },
+        "selected": false
+      },
+      {
+        "id": "x-4",
+        "sourceType": "x-conversation",
+        "topic": "KAAKA movie first single tease",
+        "riskNotes": "Low; typical entertainment hype inflation or fake leak risks; cultural fandom intensity around big-star projects.",
+        "sourceFacts": {
+          "evidenceCount": 3,
+          "distinctDomainCount": 1,
+          "distinctDomains": [
+            "x.com"
+          ],
+          "permalinkCount": 3,
+          "sectionFrontCount": 0,
+          "datedEvidenceCount": 0,
+          "oldestSourceDate": null,
+          "newestSourceDate": null
+        },
+        "selected": false
+      },
+      {
+        "id": "x-5",
+        "sourceType": "x-conversation",
+        "topic": "Emperor's Cup soccer round of 16",
+        "riskNotes": "Standard sports; potential for heated fan rivalries or misinformation on scores/refereeing; low broader sensitivity.",
+        "sourceFacts": {
+          "evidenceCount": 3,
+          "distinctDomainCount": 1,
+          "distinctDomains": [
+            "x.com"
+          ],
+          "permalinkCount": 3,
+          "sectionFrontCount": 0,
+          "datedEvidenceCount": 0,
+          "oldestSourceDate": null,
+          "newestSourceDate": null
+        },
+        "selected": false
+      }
+    ]
+  },
+  "provenance": {
+    "generatedAt": "2026-12-09T11:02:07.176Z",
+    "signalsGeneratedAt": "2026-12-09T11:01:45.889Z",
+    "windowHours": 24,
+    "generator": "grok-4.5"
+  },
+  "commitment": {
+    "algorithm": "sha256",
+    "canonicalization": "memetoro-canonical-json-1",
+    "hash": "0x05c1e5dbe355409b2f4be614cf415ab59f3b2fe052a8ecd9b724d62ca988fe62"
+  }
+}
