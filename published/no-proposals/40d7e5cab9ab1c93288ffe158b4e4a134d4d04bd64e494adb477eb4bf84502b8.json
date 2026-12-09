@@ -1,0 +1,128 @@
+{
+  "schemaVersion": "0.4.0",
+  "kind": "memetoro.no-proposal",
+  "status": "declined",
+  "declineReason": "All five signals carry high tragedy, hate/manipulation, geopolitical, legal, or financial-panic risk (active conflict and shipping attacks; far-right normalization; nuclear-proliferation politics; criminal allegations and export-control tension; bond halt plus unverified bank-breach claims), so none is a safe remixable meme concept.",
+  "selection": {
+    "consideredCount": 5,
+    "selectedSignalIds": [],
+    "candidates": [
+      {
+        "id": "news-1",
+        "sourceType": "worldwide-news",
+        "topic": "Iran-linked regional conflict, Riyadh missile threats, and Strait of Hormuz shipping risk",
+        "riskNotes": "Very high sensitivity: deaths, injuries, escalation, and possible misinformation in fast-moving battlefield claims. Tanker and LNG-fire reporting is from a digest that summarizes other reporting, so individual claims require careful verification. Avoid graphic imagery, dehumanization, and unsupported victory claims.",
+        "sourceFacts": {
+          "evidenceCount": 3,
+          "distinctDomainCount": 3,
+          "distinctDomains": [
+            "aljazeera.com",
+            "timesofindia.indiatimes.com",
+            "worldwatch.media"
+          ],
+          "permalinkCount": 2,
+          "sectionFrontCount": 1,
+          "datedEvidenceCount": 3,
+          "oldestSourceDate": "2026-12-08",
+          "newestSourceDate": "2026-12-09"
+        },
+        "selected": false
+      },
+      {
+        "id": "news-2",
+        "sourceType": "worldwide-news",
+        "topic": "AfD breakthrough in Saxony-Anhalt",
+        "riskNotes": "High political-manipulation and hate-speech risk. Memes could normalize extremist ideology, misrepresent vote totals, or stigmatize migrants and minorities. Use neutral language, distinguish the party from its voters, and verify the reported office and vote count before publication.",
+        "sourceFacts": {
+          "evidenceCount": 3,
+          "distinctDomainCount": 3,
+          "distinctDomains": [
+            "ariverofnews.com",
+            "news.com.au",
+            "sbs.news.co.kr"
+          ],
+          "permalinkCount": 1,
+          "sectionFrontCount": 2,
+          "datedEvidenceCount": 2,
+          "oldestSourceDate": "2026-12-08",
+          "newestSourceDate": "2026-12-09"
+        },
+        "selected": false
+      },
+      {
+        "id": "news-3",
+        "sourceType": "worldwide-news",
+        "topic": "U.S.–Saudi civilian nuclear agreement and Washington’s 2028 political reshuffling",
+        "riskNotes": "Legal and geopolitical sensitivity is high. Nuclear-proliferation claims can become misinformation if safeguards are not specified; political memes may misstate the resolution’s effect or portray allegations as established facts. The supplied sources are mostly live updates and secondary reports, so exact agreement terms should not be inferred.",
+        "sourceFacts": {
+          "evidenceCount": 3,
+          "distinctDomainCount": 3,
+          "distinctDomains": [
+            "apnews.com",
+            "spectrumlocalnews.com",
+            "urgent.news"
+          ],
+          "permalinkCount": 3,
+          "sectionFrontCount": 0,
+          "datedEvidenceCount": 3,
+          "oldestSourceDate": "2026-12-09",
+          "newestSourceDate": "2026-12-09"
+        },
+        "selected": false
+      },
+      {
+        "id": "news-4",
+        "sourceType": "worldwide-news",
+        "topic": "AI-chip export controls, alleged Nvidia diversion, and U.S.–China technology tension",
+        "riskNotes": "Strong misinformation and legal-sensitivity risks: an indictment is an allegation, not proof; company and government roles must not be conflated. Avoid ethnic stereotyping, evasion advice, or claims that export controls have already caused a tariff war. The NSA item is a denial of reported claims, so headline framing should preserve uncertainty.",
+        "sourceFacts": {
+          "evidenceCount": 3,
+          "distinctDomainCount": 3,
+          "distinctDomains": [
+            "ariverofnews.com",
+            "news.com.au",
+            "sbs.co.kr"
+          ],
+          "permalinkCount": 1,
+          "sectionFrontCount": 2,
+          "datedEvidenceCount": 2,
+          "oldestSourceDate": "2026-12-08",
+          "newestSourceDate": "2026-12-09"
+        },
+        "selected": false
+      },
+      {
+        "id": "news-5",
+        "sourceType": "worldwide-news",
+        "topic": "Vista Land bond suspension and unverified JPMorgan breach claims",
+        "riskNotes": "High financial-manipulation risk. Do not frame a payment disclosure issue as a confirmed default, and do not repeat unverified JPMorgan breach claims as fact. Defamatory implications, fabricated screenshots, and panic-selling rhetoric could cause real harm.",
+        "sourceFacts": {
+          "evidenceCount": 3,
+          "distinctDomainCount": 3,
+          "distinctDomains": [
+            "bloomberg.com",
+            "sbs.news.co.kr",
+            "timesofindia.indiatimes.com"
+          ],
+          "permalinkCount": 2,
+          "sectionFrontCount": 1,
+          "datedEvidenceCount": 2,
+          "oldestSourceDate": "2026-12-08",
+          "newestSourceDate": "2026-12-09"
+        },
+        "selected": false
+      }
+    ]
+  },
+  "provenance": {
+    "generatedAt": "2026-12-09T03:02:41.978Z",
+    "signalsGeneratedAt": "2026-12-09T03:02:33.461Z",
+    "windowHours": 24,
+    "generator": "grok-4.5"
+  },
+  "commitment": {
+    "algorithm": "sha256",
+    "canonicalization": "memetoro-canonical-json-1",
+    "hash": "0x40d7e5cab9ab1c93288ffe158b4e4a134d4d04bd64e494adb477eb4bf84502b8"
+  }
+}
